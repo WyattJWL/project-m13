@@ -35,7 +35,7 @@ C'est à peine un mouvement. Un balancement d'un pied sur l'autre, d'un côté p
 
 Il oublie la salle.
 
-Il oublie que quarante yeux les regardent, que les ricanements viendront dès que la musique s'arrêtera, que Laurent doit être là, quelque part, dans l'ombre, les bras croisés, en train de compter chaque seconde. Il oublie même qu'il a peur. Il y a juste ce balancement, ce front qui s'est posé sur son épaule, cette voix lointaine qui dit des mots qu'il ne comprend pas, et cette phrase, dans sa tête, qui tourne en boucle et qu'il ne dira jamais à voix haute : *c'est donc ça.*
+Il oublie que tous ces yeux les regardent, que les ricanements viendront dès que la musique s'arrêtera, que Laurent doit être là, quelque part, dans l'ombre, les bras croisés, en train de compter chaque seconde. Il oublie même qu'il a peur. Il y a juste ce balancement, ce front qui s'est posé sur son épaule, cette voix lointaine qui dit des mots qu'il ne comprend pas, et cette phrase, dans sa tête, qui tourne en boucle et qu'il ne dira jamais à voix haute : *c'est donc ça.*
 
 — Tu penses à quoi ? souffle Bastien contre son oreille.
 
@@ -101,7 +101,7 @@ La lumière revient.
 
 Elle revient d'un seul coup, blanche, crue, impitoyable, éclairant tout : les guirlandes décolorées, les bougies maladroites, le papier crépon fripé, le disque qui tourne dans le vide, et au centre de la salle, deux garçons enlacés, encore penchés l'un vers l'autre, les yeux grands ouverts.
 
-Quarante visages.
+Tous les visages.
 
 Des bouches ouvertes, des mains devant des yeux, des gloussements étouffés. Sandrine a lâché Fabrice, Valérie qui détourne la tête, Nathalie debout, très pâle, qui avance d'un pas comme pour s'interposer, et que Stéphane retient par la manche sans comprendre pourquoi.
 

@@ -43,7 +43,7 @@ Il y a trois nuits qu'il garde.
 
 Sa mère a fini par faire la paix avec quelque chose qu'elle ne nomme pas.
 
-Un dimanche d'octobre, alors qu'il lui ramène du linge à plier, elle pose son pliage et dit :
+Un dimanche d'octobre 1988, alors qu'il lui ramène du linge à plier, elle pose son pliage et dit :
 
 — Tu n'as jamais eu de petite amie sérieuse.
 
@@ -80,6 +80,30 @@ Wyatt ne dit rien. Il la prend dans ses bras, très fort, comme au premier matin
 — Alors dis-lui quand même.
 
 Ils rient. Ils pleurent un peu. Il garde ce moment toute sa vie. Il le range, avec le caillou de la Loire et la lettre de Nathalie, dans une boîte à chaussures qui n'a pas de nom.
+
+---
+
+En 1988, Nathalie a téléphoné.
+
+Elle est infirmière à Lyon, dans un service de réanimation. Elle a sa voix posée, ses lunettes qu'on devine à l'autre bout du fil. Elle n'a jamais cessé de tenir son carnet noir. Elle lui dit, sans préambule :
+
+— J'ai retrouvé le registre de l'hôpital de Moûtiers. Le tien, février 1981. À côté de ton nom, il y a un tampon. *Suivi M.13.* Je l'ai revu sur trois autres dossiers : une petite fille de Grenoble, en 1979, un homme de Dijon en 1983, un garçon de Nantes. Tous « inexpliqués ». Tous revus par la même direction départementale. Elle n'existe pas, Wyatt. Je me suis renseignée.
+
+— Qu'est-ce que ça veut dire ?
+
+— Que quelqu'un vous suit depuis le début. (Une pause.) Je te dis ça pour que tu saches. Je ne ferai rien d'imprudent. Je continue de noter.
+
+Ils se rappellent deux fois par an, jusqu'en 1991, le 13 février et le 9 avril.
+
+Wyatt le regarde longtemps.
+
+— Un jour, dit-il.
+
+— Un jour, répète Mathieu.
+
+Dans sa tête, un rire minuscule, étonné, presque heureux.
+
+*Je l'aime bien, celui-là*, souffle Bastien. *Il a l'air de savoir attendre.*
 
 ---
 
@@ -212,30 +236,6 @@ Wyatt répète. Mathieu hoche la tête. Il a les yeux brillants.
 — Merci, dit-il à l'air. D'avoir pris soin de lui, avant moi.
 
 Ce soir-là, pour la première fois depuis dix ans, Wyatt dort sans rien cacher.
-
----
-
-En 1988, Nathalie a téléphoné.
-
-Elle est infirmière à Lyon, dans un service de réanimation. Elle a sa voix posée, ses lunettes qu'on devine à l'autre bout du fil. Elle n'a jamais cessé de tenir son carnet noir. Elle lui dit, sans préambule :
-
-— J'ai retrouvé le registre de l'hôpital de Moûtiers. Le tien, février 1981. À côté de ton nom, il y a un tampon. *Suivi M.13.* Je l'ai revu sur trois autres dossiers : une petite fille de Grenoble, en 1979, un homme de Dijon en 1983, un garçon de Nantes. Tous « inexpliqués ». Tous revus par la même direction départementale. Elle n'existe pas, Wyatt. Je me suis renseignée.
-
-— Qu'est-ce que ça veut dire ?
-
-— Que quelqu'un vous suit depuis le début. (Une pause.) Je te dis ça pour que tu saches. Je ne ferai rien d'imprudent. Je continue de noter.
-
-Ils se rappellent deux fois par an, jusqu'en 1991, le 13 février et le 9 avril.
-
-Wyatt le regarde longtemps.
-
-— Un jour, dit-il.
-
-— Un jour, répète Mathieu.
-
-Dans sa tête, un rire minuscule, étonné, presque heureux.
-
-*Je l'aime bien, celui-là*, souffle Bastien. *Il a l'air de savoir attendre.*
 
 ---
 

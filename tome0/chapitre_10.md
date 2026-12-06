@@ -71,7 +71,7 @@ Il se retourne d'un bloc, dérape sur le ciment, se jette vers la porte battante
 
 Wyatt ne lève pas la main.
 
-Il n'a pas à le faire. Il lui suffit de penser, de penser à une chose simple, nette, un souvenir de ceinture de blouson, de rire en retard, de voix qui dit « arrête Laurent » trop bas pour être entendue. Quelque chose attrape Fabrice par le dos.
+Il ne décide rien. Il pense seulement à une chose simple, nette, un souvenir de ceinture de blouson, de rire en retard, de voix qui dit « arrête Laurent » trop bas pour être entendue, et ce n'est pas lui qui répond. Quelque chose, derrière la porte de lumière, que Bastien a gardée fermée toute sa vie et qui ne lui a jamais appartenu, se lève dans sa poitrine et attrape Fabrice par le dos.
 
 Il décolle. Il traverse la pièce en sens inverse, bras écartés, comme tiré par un câble. Ses talons raclent le sol, ses chaussures volent. Il percute le montant de fer d'une rangée de skis dans un fracas de métal et de bois, qui s'écroule autour de lui en une avalanche de lames.
 
@@ -107,7 +107,7 @@ La voix, dans ses mains, dans sa gorge. Bastien est à côté de lui. Son visage
 
 Wyatt regarde Thierry. Il voit sa figure ronde, ses oreilles rouges, ses doigts qui tremblent en tenant l'air devant lui comme pour arrêter une voiture. Il voit un garçon de seize ans qui a fait une chose atroce par peur et qui en fera une autre, plus tard, par honte, s'il vit. Il voit qu'il pourrait lever la main.
 
-Il la lève.
+Sa main se lève toute seule, tirée par la même colère que tout à l'heure, qui a trouvé son chemin avant qu'il ait choisi.
 
 Les yeux de Thierry se révulsent. Son corps se met à trembler. Des ombres, très longues, se mettent à courir sur les murs.
 

@@ -49,7 +49,7 @@ Le cimetière du village est vide, à une heure de route de chez Wyatt, hériss�
 
 La tombe est dans l'allée du fond.
 
-*BASTIEN ROCHE — 1966 – 1981.*
+*BASTIEN ROCHE — 1965 – 1981.*
 
 Une plaque en granit gris. Des fleurs que personne ne renouvelle. Une photo ovale sous verre, qu'on a dû choisir à la hâte, où il sourit à moitié, les cheveux dans les yeux. Sa mère a ajouté : *Notre petit soleil.* Wyatt a envie de rire, et de frapper quelqu'un.
 

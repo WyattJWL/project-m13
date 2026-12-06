@@ -87,7 +87,7 @@ Il se tourne vers Bastien, par réflexe, comme on cherche la main de quelqu'un d
 
 Bastien n'a pas bougé.
 
-Il est debout, très droit, les bras le long du corps, les yeux fixés sur la neige qui arrive. Son visage ne montre aucune peur. Il y a sur ses traits une sorte d'attention douce, intense, presque tendre, comme quand on écoute quelqu'un parler d'un chagrin.
+Il est debout, très droit, les bras le long du corps, les yeux fixés sur la neige qui arrive. Seule sa main droite se lève, à hauteur de hanche, paume ouverte, comme pour retenir quelqu'un dans un couloir. Son visage ne montre aucune peur. Il y a sur ses traits une sorte d'attention douce, intense, presque tendre, comme quand on écoute quelqu'un parler d'un chagrin.
 
 — Arrête, murmure-t-il.
 

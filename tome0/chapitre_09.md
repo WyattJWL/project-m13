@@ -109,7 +109,7 @@ Il y a un silence. La poussière flotte. Dans la lumière jaune de l'ampoule imm
 
 — Arrête.
 
-— Et toi aussi, tu devras en laisser. Une, peut-être. Je ne sais pas encore laquelle. On choisit pas toujours.
+— Toi, tu ne paies rien pour recevoir. C'est moi qui paie, pour donner. Mais après, chaque fois que tu t'en serviras, ça te coûtera. Je ne sais pas encore quoi. On choisit pas toujours.
 
 — Bastien, arrête, je t'en prie.
 

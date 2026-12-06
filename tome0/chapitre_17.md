@@ -78,7 +78,7 @@ C'est une page photocopiée, grise, penchée. Un tableau de fiche, avec un en-t�
 
 *PROGRAMME M.13 — ARCHIVE PRIMAIRE*
 *Sujet n° 1*
-*Nom : ROCHE, Bastien. Né en 1966. Décédé le 13 février 1981.*
+*Nom : ROCHE, Bastien. Né en 1965. Décédé le 13 février 1981.*
 *Statut : PORTEUR / DONNEUR.*
 *Page n° 1 sur ?*
 

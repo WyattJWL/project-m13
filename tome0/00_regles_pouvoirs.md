@@ -13,6 +13,7 @@ Non révélées en totalité dans le Tome 0. Elles servent à garder la logique.
 - Le coût touche la mémoire parce que le pouvoir se nourrit de ce qui relie à l'ancienne vie.
 
 ## Transmission
+- **Deux coûts distincts, jamais confondus** : (1) la *transmission* est payée par Bastien seul (il abandonne toutes ses années à venir) ; Wyatt reçoit gratuitement. (2) chaque *usage* est payé par celui qui l'utilise, proportionnellement : souvenir → jour → saison/année. L'été 1983 = coût d'un usage énorme (arrêter un fleuve), pas de la transmission.
 - Mort de Bastien → choix : la porte de lumière (repos) ou rester gardien et donner.
 - Il donne **la part qui protège** ; il garde la rage (cage = lignes verticales bleues). Wyatt ne reçoit que ce qu'il peut porter. Il reçoit beaucoup parce que Bastien est mort en protégeant et que le lien est total (amour).
 - La rage de Bastien « agit seule » car elle est détachée de sa volonté : elle subsiste comme une entité à moitié autonome derrière la porte.

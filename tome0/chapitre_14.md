@@ -145,7 +145,7 @@ Wyatt n'a plus de colère. Il a de la fatigue, et une curiosité terrible.
 
 — Oui.
 
-— C'était pas une année, c'était deux mois.
+— C'était pas une année, c'était deux mois. Et la dernière fois, tu m'as dit « une chose énorme, une année ». Je t'ai arrêté un fleuve.
 
 — C'est une année pour toi. Une année de cet âge-là, de cette partie-là. Ce n'est pas du temps. C'est de la matière.
 

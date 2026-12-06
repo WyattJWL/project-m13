@@ -123,7 +123,7 @@ Il n'a aucune raison d'avoir un nœud dans l'estomac. Il n'en a aucune. Il pose 
 
 Cet après-midi-là, ils reçoivent leurs chaussures et leurs skis.
 
-Le local à skis est une pièce longue, basse, étroite, qui sent la cire chaude, le caoutchouc, le froid. Des rangées de skis sont posées contre le mur comme des lances. Des bancs de bois courent le long des parois, et au fond, une porte métallique grise, fermée par un loquet, donne sur une cour de service.
+Le local à skis est une annexe accolée à la façade nord, une pièce longue, basse, étroite, qui sent la cire chaude, le caoutchouc, le froid. Des rangées de skis sont posées contre le mur comme des lances. Des bancs de bois courent le long des parois, et au fond, une porte métallique grise, fermée par un loquet, donne sur une cour de service.
 
 Wyatt prend la paire que Christiane lui tend. Elle est trop grande. Il glisse son pied dans la chaussure, sent le plastique froid lui mordre la cheville, et manque de tomber en arrière.
 
