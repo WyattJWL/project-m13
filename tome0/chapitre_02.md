@@ -43,6 +43,8 @@ Laurent se change dos aux autres, comme on le fait quand on a l'habitude d'être
 
 Il n'ajoute rien. Wyatt non plus.
 
+Sur la chemise cartonnée de Gilles, avec les fiches sanitaires des trente participants, un tampon a bavé : *SUIVI M.13*. « C'est la mutuelle, dit Gilles. Ils font tamponner tout ce qui passe. »
+
 Wyatt cherche un lit. Les places libres sont rares. Il y en a deux, côte à côte, tout au fond, près de la fenêtre : un lit superposé encore intact, aux draps pliés, comme si le séjour l'avait gardé pour eux.
 
 — On le prend, dit Bastien.

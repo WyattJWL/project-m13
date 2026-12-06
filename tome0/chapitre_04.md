@@ -129,6 +129,8 @@ Un autre quelqu'un répond « Tais-toi, tu vas réveiller tout le monde ».
 
 Et un troisième rit tout bas, avec ce petit rire en retard qui n'appartient qu'à un seul garçon dans tout le chalet.
 
+Plus tôt dans la soirée, Wyatt avait vu Laurent dans le couloir, accroupi devant un petit de sixième qui avait perdu sa moufle. Il l'avait cherchée sous trois lits, l'avait retrouvée, l'avait enfilée de force en grommelant « t'es pas doué, toi », puis lui avait ébouriffé les cheveux. Il avait relevé les yeux, vu Wyatt, et repris aussitôt son visage dur, comme on remet un masque tombé.
+
 Thierry, lui, ne rit pas. Il remonte sa couverture sur son épaule et se tourne vers le mur, comme on se détourne d'une scène à laquelle on ne veut pas appartenir. « Arrêtez avec ça, dit-il à mi-voix. Ça nous regarde pas. » Personne ne lui répond. Mais Laurent, dans l'ombre, tourne la tête et le regarde longtemps.
 
 ---

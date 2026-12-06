@@ -31,13 +31,13 @@ On lui explique, plus tard, d'une voix douce, en choisissant chaque mot.
 
 Il y a eu une avalanche.
 
-C'est un médecin qui le dit, en blouse blanche, avec des lunettes et un air de grande fatigue. Il y a eu cette nuit, vers dix heures et demie, un glissement de neige imprévisible sur le versant derrière le chalet. Une plaque instable, sans doute, avec la chaleur du jour, puis le gel de la nuit. Elle a emporté l'annexe, un petit bâtiment accolé à la façade nord, où l'on rangeait le matériel de ski. Quatre personnes s'y trouvaient.
+C'est un médecin qui le dit, en blouse blanche, avec des lunettes et un air de grande fatigue. Il y a eu cette nuit, vers dix heures et demie, un glissement de neige imprévisible sur le versant derrière le chalet. Une plaque instable, sans doute, avec la chaleur du jour, puis le gel de la nuit. Elle a emporté l'annexe, un petit bâtiment accolé à la façade nord, où l'on rangeait le matériel de ski. Six personnes s'y trouvaient.
 
-— Quatre ? dit Wyatt.
+— Six ? dit Wyatt.
 
 Le médecin hoche la tête. Sa mère lui prend la main.
 
-— Trois adolescents et un moniteur. Ils sont tous décédés. Tu as eu beaucoup de chance, mon grand. Tu étais dans l'annexe avec eux. On t'a sorti d'entre les poutres.
+— Un moniteur et cinq adolescents. Quatre sont décédés. Deux ont survécu, dont toi. Tu as eu beaucoup de chance, mon grand. On t'a sorti d'entre les poutres.
 
 — Qui ?
 
@@ -49,7 +49,7 @@ Le médecin regarde sa mère. Sa mère détourne les yeux.
 
 — Patrick Moreau, dit-il. Le moniteur. Laurent Dufresne. Fabrice Lemaire. Et… Bastien Roche.
 
-Wyatt écoute les quatre noms l'un après l'autre. Il y a en lui une chose qui ne réagit pas, qui regarde à travers, qui a compris avant que les mots ne soient dits. Il pose la main sur son ventre. Il pense : *Thierry.* Il pense : *il a dit à tout le monde.*
+Wyatt écoute les quatre noms l'un après l'autre. Quatre morts. Deux vivants. Il refait le compte sans le vouloir, comme on vérifie qu'on a bien ses clés. Il y a en lui une chose qui ne réagit pas, qui regarde à travers, qui a compris avant que les mots ne soient dits. Il pose la main sur son ventre. Il pense : *Thierry.* Il pense : *il a dit à tout le monde.*
 
 — Et… les autres ? demande-t-il d'une voix éteinte. Ceux qui étaient avec nous.
 
@@ -68,6 +68,10 @@ Wyatt serre le drap.
 — Ça veut dire qu'on ne le croit pas ?
 
 — Ça veut dire, répond le médecin, très calmement, qu'une avalanche, c'est une avalanche. Il n'y a pas d'autre version. Les gendarmes sont montés cette nuit. Ils ont tout vu. La neige était partout. Il n'y a rien d'autre à chercher.
+
+Ce n'est pas tout à fait vrai, et le médecin le sait. Les gendarmes ont trouvé un toit effondré sans trace de coulée sur le versant. Un expert en neige, venu de Chambéry le lendemain, a froncé les sourcils devant des corps marqués de coups que la neige n'explique pas. Il a écrit « traumatismes multiples, compatibles avec l'effondrement de la charpente ». Il a signé. Le procureur, prévenu par téléphone, a demandé combien de familles allaient hurler à la négligence, et combien de colonies fermeraient en France si l'on cherchait trop. L'enquête a duré huit jours. Elle a conclu à une plaque de neige exceptionnelle et à un défaut de surveillance « imputable à un moniteur décédé ».
+
+Personne n'y croit vraiment. Tout le monde y trouve son compte : les familles, la préfecture, l'assureur, Gilles.
 
 Il le dit avec la voix d'un homme qui a décidé de le dire. Il y a dans sa façon de ne pas regarder Wyatt quelque chose qui ressemble à un ordre.
 
@@ -160,6 +164,10 @@ Gilles pleure.
 Il hoche la tête, plusieurs fois, sans pouvoir parler. Il sort à reculons, sans se retourner, avec la démarche de quelqu'un qui a vu son âme disparaître derrière une porte.
 
 ---
+
+Un homme est passé avant elle, un après-midi, quand sa mère était partie chercher un thé. Quarante ans, manteau gris, mallette. Il s'est présenté à l'infirmière comme « envoyé de la direction départementale ». Il a regardé le dossier au pied du lit, noté quelque chose, puis demandé à Wyatt d'une voix polie : « Pas de trous de mémoire ? Pas de maux de tête inhabituels ? » Sur sa chemise cartonnée, un tampon bleu : *SUIVI M.13*. Il n'a pas laissé de carte.
+
+Wyatt a cru à une visite médicale. Il l'a oublié, ou il a essayé.
 
 Nathalie vient le lendemain, avec sa tante de Chambéry.
 

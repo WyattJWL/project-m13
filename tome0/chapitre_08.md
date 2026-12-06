@@ -203,6 +203,12 @@ Patrick s'est accroupi. Il regarde Bastien. Il regarde la flaque. Il regarde lon
 
 — Quoi ? demande Laurent.
 
+Patrick s'est assis sur le banc, la tête dans les mains. Pendant dix secondes, il ne dit rien. Wyatt le voit trembler. Il voit un homme de vingt-deux ans qui cherche, dans sa poche, une lettre de son père, et qui ne la sort pas.
+
+— Il aurait fallu qu'il se taise, murmure Patrick, pour lui-même. Il aurait suffi qu'il se taise.
+
+Puis il se redresse, et le visage qu'il montre n'a plus rien d'hésitant.
+
 — Il n'y a pas de témoin, sauf lui. On va dehors, dans la combe. On leur fait faire une chute. Tous les deux. Il fait nuit, il neige, ils sont partis se promener, ils ont glissé. Personne ne s'étonnera.
 
 — Tu veux…

@@ -159,6 +159,18 @@ Elle y reste dix minutes. Elle parle vite, sans hésiter, les lunettes sur le bo
 
 Elle comprend, à ce moment précis, qu'il ne fera rien. Elle remonte l'escalier avec un nœud dans la gorge. Dans le couloir, elle croise Wyatt, dit simplement « Fais attention » et lui glisse, sans explication, un petit papier plié : le numéro de téléphone de sa tante à Chambéry. « Au cas où. »
 
+Avant le dîner, Wyatt surprend Bastien dans les toilettes du rez-de-chaussée. Il est penché sur le lavabo, une main contre le carrelage, l'autre sur le nez. L'eau coule en rose. Au-dessus de lui, l'ampoule s'est mise à grésiller toute seule.
+
+— Ça va ?
+
+— Ça va. J'ai juste… (Il rit mal.) Ça vient tout seul, en ce moment. Hier, la fenêtre du dortoir s'est ouverte pendant que je dormais. Ce matin, j'ai cassé le verre du réfectoire en le regardant. Je pensais à rien.
+
+— Tu peux pas arrêter ?
+
+— Si j'essaie d'arrêter, ça empire. C'est comme retenir une toux. (Il se redresse, très pâle.) J'ai peur, Wyatt. Pas de moi. De ce que ça ferait si quelqu'un d'autre me faisait peur.
+
+L'ampoule explose. Ils restent dans le noir, un moment, à écouter le verre retomber.
+
 Le soir, il y a une conversation que personne n'entend.
 
 Elle a lieu dans l'ombre du couloir, devant la porte du bureau de Gilles, entre un moniteur de vingt-quatre ans en col roulé et un garçon de seize ans en veste de jean.

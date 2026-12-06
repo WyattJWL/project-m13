@@ -33,7 +33,7 @@ Wyatt ne bouge pas.
 
 — J'ai vu, répète Thierry. Pas tout. Je suis resté dans le coin, je crois que je me suis évanoui, ou que j'ai fait semblant, je sais plus. Mais avant ça, j'ai vu Patrick tenir le garçon par le col. J'ai vu Laurent frapper. J'ai vu Fabrice rire. Et j'ai pas bougé.
 
-— Tu avais dix-sept ans.
+— Tu avais seize ans.
 
 — Il en avait quinze.
 
@@ -135,11 +135,21 @@ Wyatt voudrait lui répondre quelque chose de grand. Il ne trouve que :
 
 — D'accord.
 
-Il ne rappellera jamais.
+Il ne rappellera pas. Mais ce n'est pas la fin de l'histoire, et Wyatt ne se le pardonnera jamais.
+
+Pendant trois semaines, il l'appelle. Il laisse sonner chez les parents Garnier, un pavillon de Joué-lès-Tours où une voix de femme répond « Il n'est pas là » avec la politesse de ceux qui ont reçu la consigne. Il lui écrit deux fois. Il passe devant le garage. Il apprend, par Nathalie, que le père de Thierry a trouvé un mot dans sa poche, un mot de l'autre garçon, et qu'il l'a mis à la porte pendant deux jours avant de le reprendre « pour les voisins ». Thierry a recommencé à manger, a repris les cours. Il a même téléphoné à Nathalie pour dire qu'il allait mieux.
+
+Le dimanche 8 avril, il appelle chez Wyatt à dix-neuf heures. C'est la mère qui décroche.
+
+— Un garçon, dit-elle. Il n'a pas laissé de nom. Il a dit qu'il rappellerait.
+
+Wyatt rappelle chez lui à vingt heures. Ça sonne dans le vide.
+
+Il se couche en se disant : *demain.*
 
 ---
 
-Le 9 avril, une brève de quatre lignes paraît dans *La Nouvelle République* : un jeune homme de dix-neuf ans, retrouvé dans le garage de ses parents. Pas de lettre.
+Le 9 avril au matin, une brève de quatre lignes paraît dans *La Nouvelle République* : un jeune homme de dix-neuf ans, retrouvé dans le garage de ses parents. Pas de lettre.
 
 Wyatt l'apprend par une voisine, au marché. Il rentre chez lui, lentement. Il s'assied sur son lit. Il reste immobile pendant des heures.
 
