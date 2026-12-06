@@ -9,6 +9,8 @@ Le ciel de montagne n'a rien à voir avec celui de Touraine.
 
 À Luynes, la nuit est un plafond sale, orangé par les lampadaires de la route de Tours, où l'on repère à la rigueur la Grande Ourse et une étoile qui clignote en dessous quand c'est un avion. Ici, à deux mille mètres d'altitude, quand le dernier nuage s'en va et que le chalet éteint ses lumières, le ciel ne ressemble plus à un plafond. Il ressemble à une mer à l'envers. Il y a des étoiles jusque dans les creux des yeux. Il y a des traînées blanches, laiteuses, qui n'ont aucune raison d'exister, et qu'on se surprend à regarder la bouche ouverte.
 
+Bastien, allongé dans la neige à côté de lui, éclate de rire sans raison, d'un rire de gosse, et les gants qu'ils ont posés entre eux se soulèvent doucement, tournent sur eux-mêmes comme deux oiseaux, puis retombent. Bastien ne l'a pas fait exprès. Il s'en aperçoit à peine. « La joie, ça fait ça, dit-il. C'est la seule fois où ça ne coûte rien. » Il a tort, mais Wyatt ne le sait pas encore.
+
 Wyatt a emporté un carnet.
 
 Pas un carnet de classe : un carnet de dessin, à couverture noire, qui sent la colle. Il l'a rempli depuis deux ans de constellations recopiées dans une encyclopédie, de planètes au crayon, de petites annotations dans la marge. Il ne l'a jamais montré à personne, sauf à sa mère, qui a dit « c'est bien, mon cœur » comme on dit « c'est bien » à quelqu'un qu'on aime et qu'on ne comprend pas.

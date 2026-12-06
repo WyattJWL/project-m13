@@ -21,7 +21,7 @@ Non révélées en totalité dans le Tome 0. Elles servent à garder la logique.
 - Déplace, allège, arrête, protège. Ne lit pas les pensées. Ne ramène pas les morts. Pas de pouvoir offensif volontaire (la colère décide à sa place : coût maximal).
 
 ## Chronologie 1981–1991
-- 13 fév. 1981 : drame. Wyatt 14 ans, Bastien 15, Thierry 16, Patrick ≈ 22.
+- 13 fév. 1981 : drame. Wyatt 14 ans, Bastien 15, Thierry 16, Patrick 24.
 - 13 fév. 1982 : premier anniversaire. Automne 1982 : psy.
 - Printemps 1983 : Caroline. Juillet 1983 : noyade, été effacé (Wyatt 16).
 - Mars–9 avril 1984 : Thierry (19 ans).

@@ -203,7 +203,7 @@ Patrick s'est accroupi. Il regarde Bastien. Il regarde la flaque. Il regarde lon
 
 — Quoi ? demande Laurent.
 
-Patrick s'est assis sur le banc, la tête dans les mains. Pendant dix secondes, il ne dit rien. Wyatt le voit trembler. Il voit un homme de vingt-deux ans qui cherche, dans sa poche, une lettre de son père, et qui ne la sort pas.
+Patrick s'est assis sur le banc, la tête dans les mains. Pendant dix secondes, il ne dit rien. Wyatt le voit trembler. Il voit un homme de vingt-quatre ans qui cherche, dans sa poche, une lettre de son père, et qui ne la sort pas.
 
 — Il aurait fallu qu'il se taise, murmure Patrick, pour lui-même. Il aurait suffi qu'il se taise.
 

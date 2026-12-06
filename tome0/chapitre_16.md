@@ -31,6 +31,16 @@ Wyatt ne répond pas.
 
 ---
 
+Il y a trois nuits qu'il garde.
+
+**Mars 1985.** Wyatt vient d'avoir dix-huit ans. Il rentre tard d'une soirée où il est resté dans un coin, un verre tiède à la main. Il trouve Bastien assis sur son lit, très net, plus qu'à l'ordinaire. Ils parlent de rien. Du bac, d'un film, du facteur qui a changé de moustache. Bastien rit, éternue de fantôme, essaie de porter un livre qui lui traverse les doigts. À trois heures, il s'arrête au milieu d'une phrase, regarde ses mains, et dit : « Tiens. » Rien d'autre. Wyatt comprend plus tard que c'était la première fois qu'il perdait le fil.
+
+**Février 1988.** Le 13, sur le toit, Wyatt attend. Le plaid sur ses genoux. Le thermos. La nuit est claire. Il attend jusqu'à minuit, puis une heure. Il dit « Messier treize » dans le vide et personne ne répond. Il reste là, la main posée à plat sur le toit froid, à côté de lui. À l'aube, il sent contre sa paume quelque chose de tiède, comme une bouche d'aération. « Pardon, murmure la voix, très loin. Je me suis perdu. Je cherchais la route. » Wyatt pleure sans bruit, le visage dans les mains. « Je suis là, dit-il. Suis ma voix. »
+
+**Septembre 1989.** Wyatt obtient sa licence. Sa mère pleure au premier rang. Il cherche des yeux, dans la foule, un garçon en chemise blanche, et ne le trouve pas. Pendant la remise des diplômes, il murmure, juste pour lui : « Tu es là ? » Un souffle, à peine, contre son oreille : *Oui. Je regarde. Tu as une tache sur ta cravate.* Il rit trop fort dans le silence de l'amphi. Un professeur le fusille du regard. Il n'a jamais été aussi heureux, ni aussi triste.
+
+---
+
 Sa mère a fini par faire la paix avec quelque chose qu'elle ne nomme pas.
 
 Un dimanche d'octobre, alors qu'il lui ramène du linge à plier, elle pose son pliage et dit :
