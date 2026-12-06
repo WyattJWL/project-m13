@@ -25,7 +25,7 @@ Il ne tombe jamais. Il n'a jamais skié de sa vie, et il descend la pente comme 
 
 — Parce que c'est la même réponse.
 
-Ils se regardent. Il y a dans l'air un froid sec, très pur, qui rend chaque mot plus net. Au-dessus d'eux, le ciel est d'un bleu dur, sans un nuage, et la neige renvoie la lumière comme une immense assiette de faïence.
+Ils se regardent. Il y a dans l'air un froid sec, pur, qui rend chaque mot plus net. Au-dessus d'eux, le ciel est d'un bleu dur, sans un nuage, et la neige renvoie la lumière comme une immense assiette de faïence.
 
 — Apprends-moi, dit Wyatt.
 
@@ -77,9 +77,9 @@ La sortie raquettes monte jusqu'à un plateau, au-dessus du chalet, où il y a u
 
 C'est un cri bref, aigu : celui d'un petit de sixième, un garçon maigre nommé Stéphane, qui vient de glisser à travers une corniche. Il y a un instant de silence. Puis un glissement. Puis un bruit sourd, énorme, comme un drap géant qu'on secoue.
 
-— AVALANCHE ! hurle Patrick.
+— AVALANCHE ! hurle Patrick. Thierry, déjà, a attrapé Stéphane par le col du blouson pour le tirer en arrière : un réflexe, avant toute pensée.
 
-Tout se passe très vite. Un pan de neige, de l'autre côté du vallon, se détache. Il est blanc, lent, majestueux, et il roule vers eux, grossissant en silence, enveloppé d'une poussière scintillante. Les enfants se figent. Quelqu'un pleure. Gilles crie des ordres que personne n'entend. Christiane serre un petit contre elle.
+Tout se passe vite. Un pan de neige, de l'autre côté du vallon, se détache. Il est blanc, lent, majestueux, et il roule vers eux, grossissant en silence, enveloppé d'une poussière scintillante. Les enfants se figent. Quelqu'un pleure. Gilles crie des ordres que personne n'entend. Christiane serre un petit contre elle.
 
 Et Wyatt, qui regarde la masse blanche approcher, comprend avec une clarté glaciale qu'ils vont mourir.
 
@@ -95,7 +95,7 @@ Ce n'est pas un cri. C'est un souhait.
 
 L'avalanche s'arrête.
 
-Pas ralentit. Pas dévie. S'arrête. À trois mètres du premier enfant. La masse de neige reste suspendue un instant, immense, comme une vague arrêtée dans un tableau, et un nuage de poudre retombe lentement sur eux, très fin, très doux, à la façon d'un rideau qu'on referme.
+Pas ralentit. Pas dévie. S'arrête. À trois mètres du premier enfant. La masse de neige reste suspendue un instant, immense, comme une vague arrêtée dans un tableau, et un nuage de poudre retombe lentement sur eux, fin, doux, à la façon d'un rideau qu'on referme.
 
 Puis plus rien.
 
@@ -150,6 +150,34 @@ Wyatt hoche la tête. Il pose une main sur son bras, doucement.
 Il rit. Il a les yeux mouillés.
 
 — Aujourd'hui, j'ai eu peur pour toi.
+
+Une goutte rouge tombe sur la marche. Bastien la regarde, surpris, se passe le dos de la main sous le nez.
+
+— Ça, c'est le prix, dit-il. Plus c'est gros, plus ça coûte.
+
+— Combien ?
+
+— Je sais pas avant. Je le sais après.
+
+Il fronce les sourcils, comme quelqu'un qui cherche ses clés.
+
+— Ma grand-mère. Elle s'appelait comment, ma grand-mère ?
+
+— Tu me demandes à moi ?
+
+— Ce matin, je le savais. (Il rit, un rire fragile.) C'est rien. Un prénom. Je lui demanderai à Pâques.
+
+Wyatt n'ose pas lui dire que la grand-mère de Bastien est morte il y a trois ans.
+
+— Et la porte ? souffle Bastien.
+
+— Quelle porte ?
+
+— Je rêve d'une porte depuis que j'ai neuf ans. Elle est couleur de juillet, sans poignée. Il y a un garçon derrière. Il ne dit rien. Il m'attend.
+
+— Il t'attend pour quoi ?
+
+— Je sais pas, avoue Bastien. Mais je ne suis pas encore prêt.
 
 Il n'y a plus rien à dire. Il y a un escalier de bois, une ampoule jaune, le bruit de trente enfants qui se chamaillent à l'étage, et au creux de cette lumière pauvre, deux garçons qui se tiennent par la manche en ayant peur que l'autre le remarque.
 

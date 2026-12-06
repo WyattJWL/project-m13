@@ -37,6 +37,12 @@ Six lits superposés, de chaque côté, avec des matelas minces et des couvertur
 
 Il y a un bruit de bagarre joyeuse dans le fond : Laurent, Fabrice et un autre grand nommé Thierry se disputent la meilleure place près du radiateur. Laurent a déjà balancé sa veste en jean sur le lit du bas, et Fabrice rit, une demi-seconde après lui, parce qu'il rit toujours une demi-seconde après lui.
 
+Laurent se change dos aux autres, comme on le fait quand on a l'habitude d'être regardé. Wyatt, par hasard, voit ses côtes : des marques jaunes, vieilles de plusieurs jours, d'autres plus violettes, plus fraîches, qui dessinent sous la peau l'empreinte d'une ceinture. Laurent croise son regard dans la vitre. Il ne baisse pas les yeux. Il enfile son pull, sans hâte, et sourit.
+
+— Chez moi, dit-il tout bas, on apprend à regarder avant de recevoir.
+
+Il n'ajoute rien. Wyatt non plus.
+
 Wyatt cherche un lit. Les places libres sont rares. Il y en a deux, côte à côte, tout au fond, près de la fenêtre : un lit superposé encore intact, aux draps pliés, comme si le séjour l'avait gardé pour eux.
 
 — On le prend, dit Bastien.
@@ -200,5 +206,9 @@ Un silence. Puis la voix de Bastien, plus basse, presque inaudible :
 — Ça fait quoi ?
 
 — Je sais pas encore, dit Bastien. Je te dirai.
+
+*Au rez-de-chaussée, dans la salle d'eau des moniteurs, Patrick se regarde dans le miroir au-dessus du lavabo. Il rajuste son col roulé. Il répète un sourire, puis une plaisanterie, une de celles qu'il fait à table, avec la bonne intonation, la bonne pause. Dans la poche de son pantalon, une lettre pliée en quatre, usée aux plis, écrite il y a sept ans par un père qui n'a jamais su dire autre chose que : « Tu seras un homme, Patrick. On ne te passera rien. »*
+
+*Il la relit sans l'ouvrir. Il l'éteint dans sa main. Il sort.*
 
 Dehors, très loin, la neige commence à tomber sans bruit, et elle tombe d'une façon qui n'est pas tout à fait naturelle : verticale, régulière, docile, comme si quelqu'un, quelque part, venait de lui demander poliment de se calmer.

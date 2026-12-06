@@ -61,6 +61,18 @@ Une ampoule rouge, au-dessus d'eux, brille un peu plus fort que les autres.
 
 ---
 
+Un peu avant dix heures, Bastien traverse la salle.
+
+Il le fait sans prévenir, entre deux chansons, en fendant les groupes avec une aisance qui ne lui ressemble pas. Il s'arrête devant Wyatt, retire son bonnet rouge, et le lui enfonce sur la tête, jusqu'aux sourcils.
+
+— Garde-le. Tu as toujours froid aux oreilles.
+
+— Tu me le reprendras demain.
+
+— Oui, dit Bastien. Demain.
+
+Il sourit. Il repart aussitôt, avant que Wyatt ait eu le temps de se demander pourquoi il avait dit ça comme on dit un mot de passe.
+
 À dix heures, Gilles éteint le tourne-disque.
 
 — Un peu de calme ! Cinq minutes ! Les moniteurs vont faire une annonce.

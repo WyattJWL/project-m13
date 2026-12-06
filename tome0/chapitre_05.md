@@ -147,6 +147,18 @@ Ils restent figés.
 
 ---
 
+Dans l'après-midi, Nathalie a frappé à la porte du bureau de Gilles.
+
+Elle y reste dix minutes. Elle parle vite, sans hésiter, les lunettes sur le bout du nez. Elle dit ce qu'elle a vu : le plaid, les mots dans l'escalier, la façon dont Patrick regarde Laurent. Elle dit : « Je crois qu'il va se passer quelque chose ce week-end. » Gilles l'écoute en tournant son stylo. Il sourit d'un sourire de directeur de colonie, plein de fatigue et de bonnes intentions.
+
+— Tu es une fille sérieuse, Nathalie. Je vais voir. Je vais en parler avec Patrick.
+
+— Avec Patrick ?
+
+— C'est mon second. Je dois lui parler.
+
+Elle comprend, à ce moment précis, qu'il ne fera rien. Elle remonte l'escalier avec un nœud dans la gorge. Dans le couloir, elle croise Wyatt, dit simplement « Fais attention » et lui glisse, sans explication, un petit papier plié : le numéro de téléphone de sa tante à Chambéry. « Au cas où. »
+
 Le soir, il y a une conversation que personne n'entend.
 
 Elle a lieu dans l'ombre du couloir, devant la porte du bureau de Gilles, entre un moniteur de vingt-quatre ans en col roulé et un garçon de seize ans en veste de jean.
@@ -174,6 +186,8 @@ Patrick sourit. C'est un sourire fin, étrange, qu'on pourrait prendre pour de l
 — Faire quoi ?
 
 — Ce qu'il faut faire, dit Patrick. Pour que les choses rentrent dans l'ordre.
+
+Il rajuste son col roulé, d'un geste qu'il a répété mille fois devant un miroir. « Moi, ajoute-t-il, on ne m'a jamais rien laissé passer. »
 
 Dans le dortoir, quelques mètres plus loin, deux garçons dorment chacun dans un lit, l'un au-dessus de l'autre, sans se parler, en faisant semblant de se détester.
 

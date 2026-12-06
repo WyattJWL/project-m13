@@ -39,3 +39,13 @@
 - Dates exactes des vacances de février 1981 (zone B).
 - Cohérence avec Kayden Vasseur (16 ans en 1991) et Franck (7 ans en 1991).
 
+
+---
+
+## RÉVISION V2 (suite à la relecture éditoriale)
+
+- Chapitres 1–11 enrichis : Patrick (père, lettre, miroir, col roulé, éducation en pension), Laurent (marques de ceinture), Thierry (gentil avec les petits, détourne le regard), Nathalie (alerte Gilles, tente de téléphoner, garde le carnet).
+- Règles des pouvoirs : s'active quand Bastien oublie d'y penser ou a peur pour autrui ; prix proportionnel (souvenir → jour → année) ; limites de Wyatt (protège, déplace, allège ; ni lire les pensées ni rendre la vie).
+- Présages : bonnet rouge donné la veille, « demain », rêve de la porte, saignements de nez.
+- Ancien ch.12 remplacé par ch.12–17 : premier anniversaire (1982), psy et Caroline (1982–83), l'été 1983 effacé, Thierry (1984), 1985–1990 (mère, Mathieu, sida, Bastien s'efface), 13 déc. 1991 (lettre Vasseur + archive « Sujet n°1 » + photo de l'été perdu : « l'année est conservée »).
+- À VÉRIFIER : dates vacances zone B 1981 ; âge de Kayden en 1991.

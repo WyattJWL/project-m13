@@ -9,7 +9,7 @@ Le car sent le skaï chaud, la clémentine et le café renversé, et Wyatt a dé
 
 Il est assis côté vitre, rangée neuf, avec son sac de sport sur les genoux parce que le porte-bagages est plein de skis qui dépassent comme des antennes. Dehors, le parking du collège est encore noir. Les phares du car font de la buée sur le goudron mouillé. Les parents se serrent en petits groupes sous les lampadaires, en manteau, les bras croisés, et agitent la main vers des vitres qui ne leur répondent pas, parce que personne ne voit rien à travers la condensation.
 
-Sa mère est là, quelque part. Elle a dit qu'elle ne resterait pas jusqu'au départ, qu'elle avait le petit déjeuner à préparer, et elle est restée. Il le sait parce qu'il a vu le manteau vert, tout au bout, près de la grille. Il ne lève pas la main. Il est trop vieux pour ça. Il lève juste le menton, très légèrement, et le manteau vert lève le sien.
+Sa mère est là, quelque part. Elle a dit qu'elle ne resterait pas jusqu'au départ, qu'elle avait le petit déjeuner à préparer, et elle est restée. Il le sait parce qu'il a vu le manteau vert, tout au bout, près de la grille. Il ne lève pas la main. Il est trop vieux pour ça. Il lève juste le menton, légèrement, et le manteau vert lève le sien.
 
 Il a quatorze ans, dont trois mois de trop dans les yeux de sa mère et une année entière de trop dans ceux des autres.
 
@@ -23,7 +23,7 @@ Bastien est debout dans l'allée, le sac à dos sur une seule épaule, un bonnet
 
 — Il y a mon sac.
 
-— Il est très bien, ton sac. Je lui laisse la fenêtre. Je prends le couloir.
+— Il est bien, ton sac. Je lui laisse la fenêtre. Je prends le couloir.
 
 Il se laisse tomber à côté de lui avant même que Wyatt n'ait eu le temps de dire oui, comme il l'a fait en sixième, en cinquième, en quatrième, sur toutes les chaises que le collège a mises sur leur chemin. Le siège émet un petit soupir. Le car frémit.
 
@@ -51,6 +51,8 @@ Trente jeunes, quatre moniteurs, un chauffeur. Une semaine de ski, un chalet en 
 
 — Vingt-neuf… trente. C'est bon !
 
+Un peu plus loin, Thierry, le grand blond aux oreilles rouges, a glissé un sachet en papier dans les mains d'un petit de sixième qui verdit déjà. « Regarde la route, pas tes pieds, lui souffle-t-il. Loin devant. Ça passe. » Personne ne le remarque. Thierry sourit à peine, rougit, et se replonge dans sa revue de motos, comme pris en faute d'être gentil.
+
 Le car démarre.
 
 Un bruit de moteur d'abord, trop fort, trop gras, qui fait taire tout le monde comme si on avait posé un couvercle sur la casserole. Puis un second bruit, plus étrange : le moteur hésite, tousse, et manque de s'arrêter. Le chauffeur jure entre ses dents, tourne la clé, appuie sur la pédale. Rien. Un silence de quelques secondes, long comme un jour.
@@ -71,6 +73,14 @@ Il a l'habitude depuis toujours, depuis le jour où, à l'école primaire, une t
 
 Il s'est promis, un soir, de ne jamais le dire à personne. Et de ne jamais le demander à Bastien non plus. Certaines choses ne se demandent pas. On les garde, comme on garde la main de quelqu'un dans la sienne sans la regarder.
 
+Il a quand même établi des règles, en secret, au dos d'un vieux devoir de géographie. La première : rien n'arrive quand Bastien *veut* que ça arrive. Les choses arrivent quand il s'oublie, ou quand il a peur pour quelqu'un. La deuxième est plus récente, et il l'a écrite en tremblant : ça coûte. Pas beaucoup, pas toujours. Un mal de tête. Un goût de métal. Un mot qui s'en va.
+
+À côté de lui, Bastien se tamponne le nez du revers de la main. Il regarde le bout de ses doigts, tachés de rouge, et les essuie sur son jean.
+
+— Ça saigne, dit-il. C'est rien. Le car, c'est petit.
+
+*Petit.* Il parle de ça comme d'une monnaie. Il pose le badge du chauffeur dans sa mémoire pour lire son nom, qu'il lui reste une seconde, et ne le retrouve plus. Il hausse les épaules. Il ne remarque pas qu'il vient de payer.
+
 ---
 
 Le car roule.
@@ -89,7 +99,7 @@ Wyatt chante, lui aussi. Il chante trop bas pour qu'on l'entende, assez haut pou
 
 Dix centimètres, c'est très peu.
 
-Dix centimètres, c'est très loin.
+Dix centimètres, c'est loin.
 
 ---
 
@@ -129,7 +139,7 @@ Il ne s'écarte pas tout de suite.
 
 — Un tout petit peu.
 
-Bastien rit, se frotte le visage, s'étire, et regarde enfin dehors. Il reste silencieux un moment. Puis, d'une voix très basse, comme s'il parlait à la montagne :
+Bastien rit, se frotte le visage, s'étire, et regarde enfin dehors. Il reste silencieux un moment. Puis, d'une voix basse, comme s'il parlait à la montagne :
 
 — C'est trop beau, hein.
 

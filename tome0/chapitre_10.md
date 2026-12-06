@@ -21,7 +21,7 @@ Il quitte le sol sans un bruit, bras écartés, jambes ballantes, comme un panti
 
 Le mur du fond le reçoit de plein fouet.
 
-Le bruit est affreux. Un craquement, très sec, très court, suivi d'un autre, plus mou. Des planches éclatent. Une poussière de bois fin s'envole. Laurent reste un instant plaqué à la paroi, à deux mètres du sol, bras en croix, la tête rejetée en arrière, puis il glisse, très lentement, en laissant derrière lui une longue trace sombre sur le bois, et s'affaisse au pied du mur comme un sac vide.
+Le bruit est affreux. Un craquement, sec, court, suivi d'un autre, plus mou. Des planches éclatent. Une poussière de bois fin s'envole. Laurent reste un instant plaqué à la paroi, à deux mètres du sol, bras en croix, la tête rejetée en arrière, puis il glisse, très lentement, en laissant derrière lui une longue trace sombre sur le bois, et s'affaisse au pied du mur comme un sac vide.
 
 Il ne se relève pas.
 
@@ -33,9 +33,9 @@ Wyatt est debout.
 
 Il ne se rappelle pas s'être levé. Il se tient au milieu de la pièce, les pieds à quelques centimètres du ciment, les bras légèrement écartés, la tête rejetée en arrière. Ses côtes ne lui font plus mal. Il n'y a plus de douleur nulle part. Il y a, à la place, un bourdonnement immense, un vide plein de lumière, et dans sa poitrine, une chose énorme qui bat à l'envers, comme un cœur qu'on aurait retourné.
 
-Autour de lui, tout est devenu très lent.
+Autour de lui, tout est devenu lent.
 
-Il voit chaque grain de poussière. Il voit chaque goutte de sueur sur le front de Fabrice. Il voit la bouche de Patrick qui s'ouvre sur un mot qu'il n'aura jamais fini de prononcer. Il voit, au-dessus de chacun d'eux, une sorte de fil, très fin, très clair, qui relie leur corps aux murs, au plafond, au sol, aux skis, à l'air lui-même. Il suffit d'y penser pour qu'il vibre.
+Il voit chaque grain de poussière. Il voit chaque goutte de sueur sur le front de Fabrice. Il voit la bouche de Patrick qui s'ouvre sur un mot qu'il n'aura jamais fini de prononcer. Il voit, au-dessus de chacun d'eux, une sorte de fil, fin, très clair, qui relie leur corps aux murs, au plafond, au sol, aux skis, à l'air lui-même. Il suffit d'y penser pour qu'il vibre.
 
 *Ce que j'ai, c'est tout.*
 
@@ -43,7 +43,7 @@ Il comprend, avec une exactitude effrayante, ce que Bastien a voulu dire.
 
 À côté de lui, quelqu'un hurle.
 
-Ce n'est pas un hurlement humain. C'est un cri qui n'a pas de voix, qui n'est pas dans l'air, qui traverse la pièce comme une onde dans de l'eau. Wyatt tourne la tête. Bastien est là, debout à ses côtés, translucide, la bouche ouverte sur ce cri sans son, les yeux brillants d'une lumière froide. Il tremble de la tête aux pieds. Ses mains sont crispées. Des lignes bleues, très fines, très droites, très verticales, montent de son corps comme des fils tendus, et se plantent dans le plafond, dans le sol, dans les murs, une par une, en grésillant doucement. Il y en a dix. Cent. Elles forment autour de lui une cage de lumière glacée.
+Ce n'est pas un hurlement humain. C'est un cri qui n'a pas de voix, qui n'est pas dans l'air, qui traverse la pièce comme une onde dans de l'eau. Wyatt tourne la tête. Bastien est là, debout à ses côtés, translucide, la bouche ouverte sur ce cri sans son, les yeux brillants d'une lumière froide. Il tremble de la tête aux pieds. Ses mains sont crispées. Des lignes bleues, fines, droites, très verticales, montent de son corps comme des fils tendus, et se plantent dans le plafond, dans le sol, dans les murs, une par une, en grésillant doucement. Il y en a dix. Cent. Elles forment autour de lui une cage de lumière glacée.
 
 Il ne regarde pas Wyatt. Il regarde les garçons. Et sur son visage, qui était si doux, qui n'a jamais fait de mal à personne, il y a une expression que Wyatt n'avait jamais vue, qu'il ne reverra, plus tard, que dans son sommeil.
 
@@ -71,7 +71,7 @@ Il se retourne d'un bloc, dérape sur le ciment, se jette vers la porte battante
 
 Wyatt ne lève pas la main.
 
-Il n'a pas à le faire. Il lui suffit de penser, de penser à une chose très simple, très nette, un souvenir de ceinture de blouson, de rire en retard, de voix qui dit « arrête Laurent » trop bas pour être entendue. Quelque chose attrape Fabrice par le dos.
+Il n'a pas à le faire. Il lui suffit de penser, de penser à une chose simple, nette, un souvenir de ceinture de blouson, de rire en retard, de voix qui dit « arrête Laurent » trop bas pour être entendue. Quelque chose attrape Fabrice par le dos.
 
 Il décolle. Il traverse la pièce en sens inverse, bras écartés, comme tiré par un câble. Ses talons raclent le sol, ses chaussures volent. Il percute le montant de fer d'une rangée de skis dans un fracas de métal et de bois, qui s'écroule autour de lui en une avalanche de lames.
 
@@ -115,7 +115,7 @@ Les yeux de Thierry se révulsent. Son corps se met à trembler. Des ombres, tr�
 
 Wyatt s'arrête.
 
-C'est la voix de Bastien, cette fois. La vraie. Très faible, très basse, qui perce l'immense bruit blanc dans sa tête comme une aiguille.
+C'est la voix de Bastien, cette fois. La vraie. Très faible, basse, qui perce l'immense bruit blanc dans sa tête comme une aiguille.
 
 — Pas lui, dit Bastien. Je veux pas.
 
@@ -155,9 +155,9 @@ Wyatt ne répond pas.
 
 — C'était pour nous protéger.
 
-— Vous avez dit qu'on avait un avenir, répète Wyatt, très doucement, et que lui n'en avait pas.
+— Vous avez dit qu'on avait un avenir, répète Wyatt, doucement, et que lui n'en avait pas.
 
-Patrick ouvre la bouche. Il la referme. Pour la première fois, quelque chose passe sur son visage qui n'est pas du calcul : un frisson, une vraie peur, très pure, très enfantine.
+Patrick ouvre la bouche. Il la referme. Pour la première fois, quelque chose passe sur son visage qui n'est pas du calcul : un frisson, une vraie peur, très pure, enfantine.
 
 — Je suis un adulte, dit-il. Tu ne peux pas.
 
@@ -171,7 +171,7 @@ Quelque chose sourit dans la tête de Wyatt. Ce n'est pas lui. Il le sent. C'est
 
 Patrick décolle.
 
-Il ne crie pas. Il n'en a pas le temps. Il monte, droit, silencieux, le col roulé tendu contre sa gorge, jusqu'au plafond de planches, qu'il traverse du crâne dans un fracas de poutres et de plâtre. La charpente gémit. Quelque chose de gros, de lourd, de très haut, se fend avec un bruit d'arbre abattu. De la neige glisse sur le toit. De la neige, énormément de neige, qui descend, qui s'accumule, qui pèse.
+Il ne crie pas. Il n'en a pas le temps. Il monte, droit, silencieux, le col roulé tendu contre sa gorge, jusqu'au plafond de planches, qu'il traverse du crâne dans un fracas de poutres et de plâtre. La charpente gémit. Quelque chose de gros, de lourd, de haut, se fend avec un bruit d'arbre abattu. De la neige glisse sur le toit. De la neige, énormément de neige, qui descend, qui s'accumule, qui pèse.
 
 Patrick retombe.
 
@@ -179,7 +179,7 @@ Il atterrit sur le dos, au milieu de la pièce, dans un nuage de poussière, de 
 
 Les murs craquent.
 
-Tout le local à skis, soudain, se met à gémir comme un grand animal blessé. Des lames se brisent. Les fenêtres éclatent vers l'intérieur. Une poutre maîtresse, au-dessus de Wyatt, s'incline lentement. Un cri terrible monte du plafond. Il y a, dans le bruit, quelque chose de plus profond que des planches qui cèdent : un long grondement, très ample, très majestueux, venu de la montagne elle-même.
+Tout le local à skis, soudain, se met à gémir comme un grand animal blessé. Des lames se brisent. Les fenêtres éclatent vers l'intérieur. Une poutre maîtresse, au-dessus de Wyatt, s'incline lentement. Un cri terrible monte du plafond. Il y a, dans le bruit, quelque chose de plus profond que des planches qui cèdent : un long grondement, très ample, majestueux, venu de la montagne elle-même.
 
 *Assez,* dit Bastien.
 
@@ -199,7 +199,7 @@ Les lignes bleues s'effacent. Le bourdonnement s'éteint. Ses pieds touchent le 
 
 Autour de lui, tout est détruit.
 
-Les skis sont en tas. Les bancs, retournés. Les murs, fendus du plancher au toit. Il y a trois corps, très immobiles, dans des postures qu'on ne peut pas décrire, dont un, tout près, qui a gardé le col roulé. Il y a un garçon qui pleure à plat ventre, à quelques pas. Et dans l'angle, contre le banc de chêne, un garçon en chemise blanche, assis, qui n'a pas bougé depuis le début, et qui a l'air de dormir.
+Les skis sont en tas. Les bancs, retournés. Les murs, fendus du plancher au toit. Il y a trois corps, immobiles, dans des postures qu'on ne peut pas décrire, dont un, tout près, qui a gardé le col roulé. Il y a un garçon qui pleure à plat ventre, à quelques pas. Et dans l'angle, contre le banc de chêne, un garçon en chemise blanche, assis, qui n'a pas bougé depuis le début, et qui a l'air de dormir.
 
 Wyatt le regarde.
 
@@ -209,7 +209,7 @@ Un grincement.
 
 Il tourne la tête.
 
-La porte battante, tout au fond, est entrouverte. Dans l'embrasure, très droite, très blanche, les mains serrées sur un livre de poche, une fille aux lunettes rondes est debout, pétrifiée. Elle a vu. Peut-être pas tout. Assez.
+La porte battante, tout au fond, est entrouverte. Dans l'embrasure, droite, blanche, les mains serrées sur un livre de poche, une fille aux lunettes rondes est debout, pétrifiée. Elle a vu. Peut-être pas tout. Assez.
 
 Nathalie ne crie pas.
 

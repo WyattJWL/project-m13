@@ -1,167 +1,135 @@
 # PROJECT-M13 — TOME 0
 ## Chapitre 12
 
-# PROJECTION ASTRALE
+# LE PREMIER ANNIVERSAIRE
 
-*1981 – 1991.*
+*Samedi 13 février 1982.*
 
-Les premières années, Wyatt ne dort pas.
+Un an.
 
-Il reste allongé dans son lit, les yeux ouverts, les mains à plat sur le drap. Il écoute respirer la maison. Il attend la nuit comme on attend un coup. Parce que c'est la nuit, seulement la nuit, que Bastien est le plus net.
+Wyatt s'est réveillé avant l'aube, avec la certitude idiote que la date aurait un goût. Elle n'en a pas. Le café de sa mère sent le café. La radio parle d'une grève des routiers. Le monde a gardé sa routine, comme un voisin qui n'a pas su.
 
-Dans la journée, il flotte, presque invisible. Une transparence au coin d'une fenêtre, un frisson dans une pièce chaude, une voix à peine plus forte qu'un souffle, qui dit « regarde » ou « attention » ou « tu devrais manger ». À l'école, au collège, au lycée, Wyatt apprend à ne pas répondre à voix haute. Il apprend à tenir une conversation silencieuse, à deux, dans sa tête, à la table de la cantine, dans le bus, au milieu d'un cours de maths.
+— Tu as dormi ? demande Bastien.
 
-La nuit, il le voit.
+Il est assis sur le rebord de la fenêtre, à contre-jour. En un an, il a changé de matière. Les premiers mois, on aurait dit un garçon qui avait trop de lumière autour de lui. Aujourd'hui, on dirait la lumière qui se souvient d'un garçon.
 
-Il s'assoit au pied du lit, en chemise blanche, les jambes croisées, et il raconte. Il raconte ce qu'il a vu pendant la journée. Les gens, les couleurs, les visages. Il raconte les étoiles, qui n'ont pas de limites là où il est. Il dit : « Aujourd'hui, j'ai suivi un chat sur un toit pendant trois heures, il a rien compris. » Il dit : « Il y a une dame à l'arrêt de bus qui parle toute seule, comme nous. » Il dit : « Tu as mal dormi. Tu as fait le rêve de la poutre. »
+— Non.
 
-Wyatt répond tout bas, avec la gorge.
+— Moi non plus. Enfin, moi, je dors jamais. Mais j'ai fait semblant, par solidarité.
 
-Il n'a jamais été seul. C'est ce qui le rend fou, parfois. Il n'est jamais seul, et il est seul tout le temps.
+Wyatt sourit malgré lui. Il a appris à sourire sans que ça se voie, parce que sa mère le surveille. Depuis la montagne, elle le regarde comme on regarde une casserole sur le feu. Elle ne dit rien. Elle laisse la porte de sa chambre entrouverte la nuit, de quelques centimètres seulement. Une marge.
 
----
+— Tu veux faire quoi, aujourd'hui ? demande Bastien.
 
-Il y a des règles, qu'il apprend peu à peu.
+— Rien.
 
-La première : *il ne faut pas penser trop fort.* Il l'apprend en cassant, sans le vouloir, tous les verres de la cuisine un soir de colère. Il l'apprend en faisant frémir les lampes de la classe en voyant une fille embrasser un garçon dans la cour. Il apprend à garder le monde au bout de ses doigts comme on tient un oiseau, sans le serrer, sans le lâcher.
+— Parfait. Je suis très fort en rien.
 
-La deuxième : *chaque fois qu'on l'utilise, il y a un prix.* Il découvre ça à seize ans, après avoir sauvé de la noyade un petit de six ans, dans la Loire, sans que personne ne le voie. En rentrant, il ne se souvient plus de l'été entier. Pas de trou précis : un été, un vrai, un de ces étés qu'on garde pour toujours, qui n'a tout simplement jamais eu lieu. Il cherche. Il fouille. Rien. Sur le calendrier, juillet et août sont là. Dans sa tête, ils sont blancs.
+Ils font rien jusqu'à midi. Wyatt range ses cassettes. Bastien commente. Il a des avis sur tout, à présent, des avis de fantôme qui a eu douze mois pour lire par-dessus les épaules de quarante personnes. Il dit que le voisin du dessus triche aux mots croisés. Il dit que la boulangère aime le facteur, que le facteur ne le sait pas, et que ça ne durera pas. Il dit : « Les gens sont des histoires qui marchent. »
 
-— Je te l'avais dit, murmure Bastien, ce soir-là, avec une tristesse qui n'a pas de fond. Une année. On choisit pas laquelle.
+À quinze heures, Wyatt dit :
 
-— Elle est où, cette année ?
+— Je voudrais aller au cimetière.
 
-— Quelque part, répond Bastien. Quelqu'un la garde.
+Le silence qui suit est court, mais il y a de la place dedans.
 
-Il ne sait pas qui. Il ne le saura que bien plus tard.
+— Je suis pas obligé de venir, dit Bastien.
 
-La troisième règle, il ne l'apprend jamais. Il la sent seulement, dans la gorge, quand il y pense trop fort : *il y a quelque chose, derrière la porte de la rage, qui n'est pas à lui.*
+— Je sais.
 
-Il y a des nuits où il l'entend frapper.
+— Tu veux que je vienne ?
 
----
+— Je sais pas.
 
-Thierry se pend en 1984.
-
-C'est dans le journal local, une brève de quatre lignes : un jeune homme de dix-neuf ans, retrouvé dans son garage. Pas de lettre. Wyatt l'apprend par une voisine, au marché. Il rentre chez lui. Il s'assied sur son lit. Il reste immobile pendant des heures.
-
-— Ce n'est pas ta faute, dit Bastien.
-
-— Il avait vu.
-
-— Il avait vu et il avait rien dit. C'est pas pareil.
-
-— Je l'ai laissé vivre.
-
-— Et c'est la seule chose dont tu peux être sûr, dit Bastien. Que tu l'as laissé vivre. Pas qu'il a su quoi en faire.
-
-Wyatt se tait. Il pense à un garçon aux oreilles rouges qui pleurait sur le ciment. Il pense à ce qu'on ne dit pas. Il pense qu'il y a des vérités qui n'ont pas de destinataire.
-
-Nathalie lui écrit la même année.
-
-Une lettre sans adresse de retour, sur du papier de classe. Quelques lignes tracées d'une écriture ronde et appliquée.
-
-*Je n'ai rien dit. Je ne dirai jamais rien. J'ai vu le garçon à côté de toi, avant que la poutre tombe. Je ne sais pas ce que c'était. Mais il m'a fait signe. Il avait l'air gentil.*
-
-*Je voulais juste que tu saches que quelqu'un le sait.*
-
-*N.*
-
-Il garde la lettre toute sa vie.
+— Alors je viens, décide Bastien. Mais je reste derrière toi. Je suis pas très bon avec les pierres.
 
 ---
 
-Le 13 février de chaque année, Wyatt monte sur le toit de sa maison, avec un plaid.
+Le cimetière du village est vide, à une heure de route de chez Wyatt, hérissé de chrysanthèmes fanés et de bacs en plastique. Wyatt marche entre les rangs, les mains dans les poches de son manteau. Dans la poche gauche, il y a un bonnet rouge, qu'il n'a jamais osé porter.
 
-Il ne dit à personne pourquoi. Sa mère a fini par comprendre, au bout de quelques années, et elle lui prépare, ce soir-là, un thermos de chocolat chaud qu'elle pose sans commentaire sur le rebord de la fenêtre. Il s'assoit. Il lève les yeux.
+La tombe est dans l'allée du fond.
 
-Au-dessus de lui, quand la nuit est très claire, au-dessus d'une constellation en forme de H déformé, il y a une petite tache pâle, floue, qui ressemble à une goutte de lait sur du velours noir.
+*BASTIEN ROCHE — 1966 – 1981.*
 
-— Messier treize, dit-il.
+Une plaque en granit gris. Des fleurs que personne ne renouvelle. Une photo ovale sous verre, qu'on a dû choisir à la hâte, où il sourit à moitié, les cheveux dans les yeux. Sa mère a ajouté : *Notre petit soleil.* Wyatt a envie de rire, et de frapper quelqu'un.
 
-À côté de lui, dans l'air, il y a une silhouette de lumière qui a la tête levée.
+— Elle n'a pas vu que ça te va pas, dit-il.
 
-— Messier treize, répond Bastien.
+— « Petit soleil » ? C'est pas faux, répond Bastien, dans son dos. Je rayonne. Mais surtout, je tape sur les nerfs de tout le monde.
 
-Ils ne disent rien d'autre. Il n'y a rien d'autre à dire. Ils restent là, l'un contre l'autre, sans se toucher, sous un plaid qui ne tient chaud qu'à l'un des deux.
+— Arrête.
 
-Chaque année, c'est la même chose. Chaque année, la silhouette est un peu plus fine, un peu plus pâle, comme si le temps usait ce qui reste. Chaque année, Wyatt se demande combien de fois encore.
+— Pardon.
 
-Et chaque année, Bastien murmure, à la fin de la nuit, avant que le jour ne se lève :
+Wyatt s'accroupit. Il pose le bonnet sur la pierre, bien droit. Il ne dit rien. Il pense à tout. Le slow. Le hall. Les mains. Le rouge sur le chêne. Il pense : *tu m'as dit « demain ».*
 
-— On s'en va ?
+Une femme vient d'entrer dans l'allée. Petite, un cabas, le dos voûté d'avoir porté quelque chose de lourd pendant un an. Elle s'arrête à trois mètres. Elle regarde le garçon accroupi devant la tombe de son fils.
 
-— Pas encore, répond Wyatt.
+— Vous êtes un ami de Bastien ? demande-t-elle.
 
-— D'accord.
+Wyatt se relève trop vite.
 
-— Tu m'avais promis.
+— Oui, madame.
 
-— Je tiens toujours mes promesses, dit Bastien. Même celles que tu m'as faites.
-
----
-
-Le 13 décembre 1991 est un vendredi.
-
-Wyatt a vingt-quatre ans. Il travaille comme préparateur de laboratoire dans une petite annexe de l'université de Tours, où il passe ses journées à étiqueter des fioles et à répondre aux courriers des chercheurs. Il porte des lunettes. Il a appris à sourire. Il a appris à ne jamais regarder à côté de lui quand il y a du monde.
-
-Ce matin-là, une lettre arrive, tapée à la machine, signée d'un nom qu'il ne connaît pas.
-
-*Monsieur,*
-
-*Je travaille depuis dix ans sur un phénomène que mes collègues refusent de reconnaître : des cas de transmission, de mémoire ou de capacité, entre des individus que rien ne relie. J'ai consulté les dossiers de la préfecture de Savoie. L'avalanche du 13 février 1981, au chalet des Mélèzes, ne ressemble à aucune autre. Les relevés indiquent un phénomène localisé, impossible à expliquer. Vous êtes, à ma connaissance, le seul survivant capable de me répondre.*
-
-*Je crois que vous n'êtes pas seul.*
-
-*Docteur K. Vasseur*
-*Programme M.13, treizième essai*
-
-Wyatt lit la lettre deux fois.
-
-Il la pose sur son bureau. Il reste un long moment à la regarder, la tête vide, les mains à plat de chaque côté. Dans l'air, tout près de son épaule, une silhouette transparente se penche pour lire par-dessus lui.
-
-— M treize, murmure-t-elle.
+— Vous étiez à la colonie ?
 
 — Oui.
 
-— Il dit « treizième essai ».
+Elle hoche la tête. Elle regarde le bonnet rouge sur le granit, puis ses mains, qui tremblent un peu sur la poignée du cabas.
 
-— Oui.
+— On m'a dit qu'il n'avait pas souffert, dit-elle.
 
-— C'est une coïncidence ?
+Wyatt regarde Bastien. Bastien, derrière sa mère, est devenu très immobile. Il a les yeux fixés sur la nuque de cette femme qu'il ne peut plus toucher.
 
-— Non, dit Wyatt.
+— Dis-lui, souffle-t-il. S'il te plaît. Dis-lui n'importe quoi de gentil.
 
-Il regarde par la fenêtre. Il fait gris. Il pleut sur le parking du laboratoire. Une voiture démarre. Une porte claque. Le monde continue, avec son indifférence merveilleuse, comme si rien n'avait jamais eu d'importance.
+Wyatt avale sa salive.
 
-Il se retourne vers l'épaule vide.
+— Il n'a pas eu peur, madame. Il pensait aux autres. Jusqu'au bout.
 
-— Qu'est-ce que tu en penses ?
+Ce n'est pas un mensonge. Ce n'est pas toute la vérité. C'est la seule partie qui puisse servir à quelqu'un.
 
-Bastien sourit.
+Elle pleure sans bruit, comme on pleure quand on a déjà tout pleuré. Elle effleure le bonnet du bout des doigts.
 
-C'est un sourire qu'il n'a pas eu depuis dix ans. Un vrai sourire, un peu en coin, avec quelque chose de malicieux et de très jeune.
+— Il l'aimait, ce bonnet.
 
-— Je pense qu'on va peut-être pouvoir faire quelque chose de tout ça, dit-il.
+— Je sais.
 
-— Quoi ?
+— Gardez-le. Je ne peux pas. Il est à vous maintenant.
 
-— Je sais pas, avoue-t-il. Mais je préfère qu'on le fasse à deux.
+— Il était à moi, murmure Wyatt, avant de comprendre qu'il vient de dire une chose qu'il n'aurait pas dû.
 
-Wyatt prend un stylo. Il écrit sur le dos de l'enveloppe, d'une écriture un peu penchée :
+Elle ne relève pas. Elle lui serre le bras, très fort, une seconde, puis elle s'en va, voûtée, vers l'autre bout de l'allée.
 
-*Réponse : oui.*
+Quand elle a disparu, Bastien dit :
 
-Il ajoute, dessous, plus petit, comme on met la date sur un dessin d'étoiles :
+— C'est la première fois que je l'entends parler depuis le dortoir.
 
-*13 décembre 1991. On est là.*
+— Tu as entendu quoi ?
 
-Et dehors, très haut, derrière les nuages que personne ne regarde, au-dessus d'une constellation en forme de H déformé, quelque part dans le jour qui n'a pas besoin d'elles, des centaines de milliers d'étoiles serrées les unes contre les autres tournent doucement dans le noir.
+— Qu'elle est fatiguée. Rien d'autre.
 
-Pour ne pas avoir froid.
+— Elle est fatiguée.
 
----
+— Moi aussi, dit Bastien.
 
-**FIN DU TOME 0**
+Wyatt reprend le bonnet. Il le fourre dans sa poche. Il ne le met pas encore.
 
-*Les années qui suivent s'écrivent ailleurs.*
+Ce soir-là, sur le toit, avec un plaid, il lève la tête vers la constellation.
+
+Messier treize est là. Une goutte de lait sur du velours.
+
+— Un an, dit-il.
+
+— Un an, répète Bastien.
+
+— Tu veux t'en aller ?
+
+Il n'a pas posé la question depuis la veille de l'enterrement.
+
+— Pas encore.
+
+— Tu es sûr ?
+
+— Non, dit Bastien. Mais je crois que « sûr », c'est un truc de vivants.
+

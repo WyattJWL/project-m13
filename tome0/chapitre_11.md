@@ -11,7 +11,7 @@ Il ne sait pas où il est. Il ne sait pas quel jour on est. Il sait seulement qu
 
 Il tourne la tête.
 
-À côté du lit, il y a une chaise, et sur la chaise, une femme en manteau vert, très droite, les mains sur les genoux, les yeux rougis. Elle dort assise, ou fait semblant.
+À côté du lit, il y a une chaise, et sur la chaise, une femme en manteau vert, droite, les mains sur les genoux, les yeux rougis. Elle dort assise, ou fait semblant.
 
 — Maman.
 
@@ -27,7 +27,7 @@ Elle pleure. Il n'a jamais vu sa mère pleurer.
 
 ---
 
-On lui explique, plus tard, d'une voix très douce, en choisissant chaque mot.
+On lui explique, plus tard, d'une voix douce, en choisissant chaque mot.
 
 Il y a eu une avalanche.
 
@@ -119,7 +119,15 @@ Il reste debout longtemps. Dans le couloir, quelqu'un passe en poussant un chari
 
 — Je sais, dit Gilles. Mais je n'ai pas d'autre solution.
 
-Il y a, dans sa voix, une supplication.
+Il se frotte le visage.
+
+— Patrick avait dix-sept ans quand on a trouvé une lettre qu'il avait écrite à un camarade de lycée. Son père l'a mis en pension, chez des prêtres, pour « le redresser ». Il m'a dit un soir : « On guérit, Gilles. On guérit si les autres aident. » Il y croyait. C'est ce qui est horrible.
+
+— Ça n'excuse rien.
+
+— Rien, dit Gilles. Rien du tout.
+
+Sa voix supplie.
 
 Wyatt regarde le plafond blanc, le goutte-à-goutte de la perfusion, la poussière dans la lumière du couloir. Il pense à ce que Bastien lui a dit dans le temps arrêté : *il y a toujours un prix.* Il pense à la poutre qui a cédé, aux quatre corps sous la neige, aux parents qui vont recevoir un coup de téléphone dans l'après-midi, aux cercueils.
 
@@ -153,13 +161,33 @@ Il hoche la tête, plusieurs fois, sans pouvoir parler. Il sort à reculons, san
 
 ---
 
+Nathalie vient le lendemain, avec sa tante de Chambéry.
+
+Elle laisse la tante discuter avec l'infirmière dans le couloir. Elle entre seule, ferme la porte, pose sur le drap un carnet à couverture noire qu'elle a récupéré dans le dortoir avant que les gendarmes ne scellent les chambres.
+
+— C'est à toi.
+
+— Merci.
+
+Elle reste debout. Ses lunettes ont pris la buée. Elle parle bas, d'une voix précise, comme une élève qui récite.
+
+— J'ai essayé de téléphoner. La ligne était coupée depuis l'après-midi, à cause de la neige. Je suis revenue en courant. J'ai ouvert la porte. J'ai vu.
+
+— Tu as vu quoi ?
+
+— Ce que j'ai vu, dit-elle, personne ne me croira. Alors j'ai décidé de dire que je n'ai rien vu. Mais je vais tout noter. Chaque nom, chaque mot de Patrick, chaque chose que Gilles a faite et pas faite. Quelqu'un, un jour, voudra savoir.
+
+Elle sourit à peine.
+
+— Je n'ai pas pu l'empêcher. Mais je peux me souvenir.
+
 Quand il est seul, Wyatt tourne la tête vers la fenêtre.
 
-Il fait nuit. La neige tombe, de gros flocons lents, silencieux, qui se posent sur le rebord et fondent. Il y a la lueur d'un lampadaire. Il y a sa propre silhouette, très pâle, dans le reflet de la vitre.
+Il fait nuit. La neige tombe, de gros flocons lents, silencieux, qui se posent sur le rebord et fondent. Il y a la lueur d'un lampadaire. Il y a sa propre silhouette, pâle, dans le reflet de la vitre.
 
 Et à côté de sa silhouette, dans le reflet, il y en a une autre.
 
-Elle n'est pas dans la pièce. Il le vérifie, en tournant la tête : le lit voisin est vide, la chaise est vide, le couloir est vide. Mais dans la vitre, tout contre son épaule, très pâle, très fine, un peu floue, il y a un garçon en chemise blanche, qui regarde dehors avec lui.
+Elle n'est pas dans la pièce. Il le vérifie, en tournant la tête : le lit voisin est vide, la chaise est vide, le couloir est vide. Mais dans la vitre, tout contre son épaule, pâle, très fine, un peu floue, il y a un garçon en chemise blanche, qui regarde dehors avec lui.
 
 — Bastien ?
 
@@ -169,7 +197,7 @@ Le reflet ne se retourne pas. Il garde les yeux sur la neige.
 
 Un silence.
 
-Puis, dans l'air, dans le coin de la pièce, d'une voix très lointaine, qui ne passe ni par les oreilles ni par la gorge, qui se pose directement quelque part derrière ses yeux :
+Puis, dans l'air, dans le coin de la pièce, d'une voix lointaine, qui ne passe ni par les oreilles ni par la gorge, qui se pose directement quelque part derrière ses yeux :
 
 — Je suis là.
 
@@ -177,7 +205,7 @@ Wyatt se met à pleurer.
 
 Il pleure à gros sanglots, sans aucune retenue, en mordant l'oreiller pour qu'on n'entende pas, pour qu'on n'entre pas, pour qu'on ne lui dise pas que ça va aller. Il pleure sur un garçon qui n'a jamais fait de mal à personne. Il pleure sur un baiser de trois secondes. Il pleure sur des étoiles serrées les unes contre les autres.
 
-Et dans l'ombre, à côté de lui, quelque chose de léger, de tiède, de très ténu, se pose sur ses cheveux, comme une main qui ne peut plus rien toucher mais qui essaie quand même.
+Et dans l'ombre, à côté de lui, quelque chose de léger, de tiède, de ténu, se pose sur ses cheveux, comme une main qui ne peut plus rien toucher mais qui essaie quand même.
 
 ---
 
@@ -185,11 +213,11 @@ Et dans l'ombre, à côté de lui, quelque chose de léger, de tiède, de très 
 
 *Il y a deux cents personnes.*
 
-*Les parents de Bastien, un couple de commerçants sans histoire, restent très droits, très dignes, très muets. Sa sœur aînée tient une rose à la main. Le curé parle d'un garçon « solaire », « discret », « qui aimait la montagne ».*
+*Les parents de Bastien, un couple de commerçants sans histoire, restent très droits, dignes, muets. Sa sœur aînée tient une rose à la main. Le curé parle d'un garçon « solaire », « discret », « qui aimait la montagne ».*
 
 *Sur la dernière rangée, une fille en lunettes rondes, qui n'a pas dit un mot depuis une semaine, serre un livre de poche contre son manteau.*
 
-*Au premier rang, un garçon de quatorze ans, le visage encore violacé, le bras en écharpe, regarde le cercueil blanc sans le voir. À côté de lui, très pâle, très immobile, à un endroit que personne ne remarque, une silhouette en chemise blanche regarde aussi.*
+*Au premier rang, un garçon de quatorze ans, le visage encore violacé, le bras en écharpe, regarde le cercueil blanc sans le voir. À côté de lui, très pâle, immobile, à un endroit que personne ne remarque, une silhouette en chemise blanche regarde aussi.*
 
 *À la sortie, sur le parvis, une vieille dame embrasse Wyatt sur les deux joues et murmure : « Tu étais son meilleur ami, n'est-ce pas ? »*
 

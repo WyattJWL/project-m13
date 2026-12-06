@@ -11,7 +11,7 @@ Le ciel de montagne n'a rien à voir avec celui de Touraine.
 
 Wyatt a emporté un carnet.
 
-Pas un carnet de classe : un carnet de dessin, à couverture noire, qui sent la colle. Il l'a rempli depuis deux ans de constellations recopiées dans une encyclopédie, de planètes au crayon, de petites annotations dans la marge. Il ne l'a jamais montré à personne, sauf à sa mère, qui a dit « c'est très bien, mon cœur » comme on dit « c'est très bien » à quelqu'un qu'on aime et qu'on ne comprend pas.
+Pas un carnet de classe : un carnet de dessin, à couverture noire, qui sent la colle. Il l'a rempli depuis deux ans de constellations recopiées dans une encyclopédie, de planètes au crayon, de petites annotations dans la marge. Il ne l'a jamais montré à personne, sauf à sa mère, qui a dit « c'est bien, mon cœur » comme on dit « c'est bien » à quelqu'un qu'on aime et qu'on ne comprend pas.
 
 Il l'a glissé dans sa poche de blouson, ce soir-là, sans réfléchir.
 
@@ -59,13 +59,13 @@ Bastien le prend avec précaution. Il le tient comme un oiseau. Il l'ouvre au ha
 
 — Messier treize ?
 
-— Un astronome français, Charles Messier, au XVIIIᵉ siècle, a dressé une liste de choses floues dans le ciel, pour ne pas les confondre avec les comètes. La treizième, c'est un amas globulaire. Des centaines de milliers d'étoiles, très serrées, à vingt-cinq mille années-lumière. Il paraît qu'on le voit à l'œil nu, quand il fait très noir.
+— Un astronome français, Charles Messier, au XVIIIᵉ siècle, a dressé une liste de choses floues dans le ciel, pour ne pas les confondre avec les comètes. La treizième, c'est un amas globulaire. Des centaines de milliers d'étoiles, très serrées, à vingt-cinq mille années-lumière. Il paraît qu'on le voit à l'œil nu, quand il fait noir.
 
 — Là ?
 
 — Là.
 
-Wyatt lève le doigt. Bastien suit son geste. Dans le ciel, très haut, au-dessus de l'épaule d'une constellation en forme de H déformé, il y a une petite tache pâle, floue, qui ressemble à une goutte de lait tombée sur du velours noir.
+Wyatt lève le doigt. Bastien suit son geste. Dans le ciel, haut, au-dessus de l'épaule d'une constellation en forme de H déformé, il y a une petite tache pâle, floue, qui ressemble à une goutte de lait tombée sur du velours noir.
 
 — Je la vois, souffle Bastien.
 
@@ -91,7 +91,7 @@ Ils restent silencieux. L'air est si calme qu'on entend le sang dans ses oreille
 
 Il n'a pas voulu dire ça. Il l'a dit. C'est sorti d'un seul coup, dans le froid, comme de la vapeur.
 
-Bastien ne répond pas. Il reste immobile. Puis, très lentement, il ramène le plaid autour de leurs deux épaules et se rapproche, sans un mot, jusqu'à ce que leurs cuisses se touchent à travers les épaisseurs de laine et de coton. Il reste là. Il ne bouge plus.
+Bastien ne répond pas. Il reste immobile. Puis, lentement, il ramène le plaid autour de leurs deux épaules et se rapproche, sans un mot, jusqu'à ce que leurs cuisses se touchent à travers les épaisseurs de laine et de coton. Il reste là. Il ne bouge plus.
 
 — Messier treize, répète-t-il à voix basse.
 
@@ -128,6 +128,8 @@ Dans l'obscurité du dortoir, quelqu'un murmure « Je te l'avais dit ».
 Un autre quelqu'un répond « Tais-toi, tu vas réveiller tout le monde ».
 
 Et un troisième rit tout bas, avec ce petit rire en retard qui n'appartient qu'à un seul garçon dans tout le chalet.
+
+Thierry, lui, ne rit pas. Il remonte sa couverture sur son épaule et se tourne vers le mur, comme on se détourne d'une scène à laquelle on ne veut pas appartenir. « Arrêtez avec ça, dit-il à mi-voix. Ça nous regarde pas. » Personne ne lui répond. Mais Laurent, dans l'ombre, tourne la tête et le regarde longtemps.
 
 ---
 
@@ -169,4 +171,4 @@ Il ne dit pas « je t'aime ». Il n'a pas besoin. La phrase est là, entre eux, 
 
 Mais aucun des deux ne bouge.
 
-Au-dessus du chalet, sans un bruit, l'amas d'Hercule continue de tourner dans le noir, très lentement, avec ses centaines de milliers d'étoiles serrées les unes contre les autres pour ne pas avoir froid.
+Au-dessus du chalet, sans un bruit, l'amas d'Hercule continue de tourner dans le noir, lentement, avec ses centaines de milliers d'étoiles serrées les unes contre les autres pour ne pas avoir froid.

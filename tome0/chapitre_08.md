@@ -13,7 +13,7 @@ Ils sont six. Il y a Patrick, devant. Il y a Laurent, Fabrice, Thierry, derrièr
 
 La porte se referme.
 
-Elle le fait sans bruit, sur un système de ressort. On entend seulement, à l'autre bout, la musique du slow qui continue de tourner dans la salle des fêtes, assourdie par l'épaisseur des murs, très loin, comme un souvenir.
+Elle le fait sans bruit, sur un système de ressort. On entend seulement, à l'autre bout, la musique du slow qui continue de tourner dans la salle des fêtes, assourdie par l'épaisseur des murs, loin, comme un souvenir.
 
 — On est entre nous, dit Patrick.
 
@@ -33,7 +33,7 @@ Il sourit. Il y a de la tendresse dans son sourire. C'est ce qui est le plus ins
 
 — Vous êtes jeunes, dit-il. Vous allez comprendre. Ce soir, vous allez avoir une bonne leçon. Et demain, on dira à tout le monde que vous vous êtes disputés, que vous êtes tombés, que ça s'est mal passé. Personne n'ira chercher plus loin.
 
-Bastien, qui n'a pas bougé, parle enfin. Sa voix est très douce.
+Bastien, qui n'a pas bougé, parle enfin. Sa voix est douce.
 
 — Laissez-le partir. C'est moi que vous voulez.
 
@@ -77,7 +77,7 @@ Sa lèvre est fendue. Un filet de sang coule sur son menton, tout net, sur la ch
 
 Laurent le frappe encore.
 
-Il est méthodique, appliqué, presque propre. Il frappe pour faire mal, pas pour détruire. On sent qu'il croit sincèrement agir. Il fait ce que quelqu'un lui a appris, dans une cour de récréation, dans une cuisine, à la messe : on remet les choses à leur place.
+Il est méthodique, appliqué, presque propre. Il frappe pour faire mal, pas pour détruire. Wyatt reconnaît la méthode : il l'a vue inscrite sous des bleus jaunes, sur les côtes de ce garçon. Laurent ne frappe pas, il restitue. On sent qu'il croit sincèrement agir. Il fait ce que quelqu'un lui a appris, dans une cour de récréation, dans une cuisine, à la messe : on remet les choses à leur place.
 
 Patrick ne frappe pas. Il surveille. Il compte presque, comme un arbitre.
 
@@ -93,7 +93,7 @@ Patrick ne frappe pas. Il surveille. Il compte presque, comme un arbitre.
 
 ---
 
-Il y a un moment où tout bascule, et il est très petit.
+Il y a un moment où tout bascule, et il est petit.
 
 Il tient dans la main de Fabrice. Dans un geste d'impatience, de peur peut-être, de maladresse, Fabrice pousse Bastien des deux paumes contre la poitrine, pour le faire reculer.
 
@@ -117,7 +117,7 @@ Personne ne bouge.
 
 — Relevez-le !
 
-Thierry s'accroupit. Il secoue Bastien par l'épaule, d'abord doucement, puis plus fort. La tête roule. Un liquide sombre, très lent, très épais, s'étale lentement sur le ciment, de l'arrière du crâne jusqu'à la rainure d'un rail. Thierry recule, les mains ouvertes, comme brûlé.
+Thierry s'accroupit. Il secoue Bastien par l'épaule, d'abord doucement, puis plus fort. La tête roule. Un liquide sombre, lent, très épais, s'étale lentement sur le ciment, de l'arrière du crâne jusqu'à la rainure d'un rail. Thierry recule, les mains ouvertes, comme brûlé.
 
 — Il respire pas, dit-il d'une voix blanche.
 
@@ -181,7 +181,7 @@ Et plus rien.
 
 Wyatt ne crie pas.
 
-C'est la chose que personne, après, ne comprendra : il ne crie pas. Il reste immobile, à genoux, la tête de Bastien entre les mains, les doigts dans ses cheveux mouillés. Il sent le poids de la nuque. Il sent le froid qui gagne déjà la peau. Il regarde le visage de Bastien, qui est resté très beau, très paisible, avec ce fil de sang qui sèche sur son menton, et il n'arrive pas à croire que quelqu'un ait pu l'éteindre en si peu de temps.
+C'est la chose que personne, après, ne comprendra : il ne crie pas. Il reste immobile, à genoux, la tête de Bastien entre les mains, les doigts dans ses cheveux mouillés. Il sent le poids de la nuque. Il sent le froid qui gagne déjà la peau. Il regarde le visage de Bastien, qui est resté beau, paisible, avec ce fil de sang qui sèche sur son menton, et il n'arrive pas à croire que quelqu'un ait pu l'éteindre en si peu de temps.
 
 — Merde, souffle Laurent. Merde, merde.
 
@@ -197,7 +197,7 @@ C'est la chose que personne, après, ne comprendra : il ne crie pas. Il reste im
 
 Il n'a pas haussé la voix. Il a dit ça comme on pose un couvercle. Les trois garçons se taisent.
 
-Patrick s'est accroupi. Il regarde Bastien. Il regarde la flaque. Il regarde longuement Wyatt, agenouillé, les mains dans les cheveux d'un mort, et on voit passer sur son visage tout ce qu'il pense, très vite, très proprement, comme des chiffres qu'on aligne.
+Patrick s'est accroupi. Il regarde Bastien. Il regarde la flaque. Il regarde longuement Wyatt, agenouillé, les mains dans les cheveux d'un mort, et on voit passer sur son visage tout ce qu'il pense, très vite, proprement, comme des chiffres qu'on aligne.
 
 — Bon, dit-il. On n'a plus le choix.
 
@@ -229,7 +229,7 @@ Dans les tuyaux de chauffage, quelque chose s'est mis à gronder.
 
 — C'est le radiateur, dit Fabrice, qui ne regarde pas.
 
-— Non, dit Thierry, très bas. C'est pas ça.
+— Non, dit Thierry, bas. C'est pas ça.
 
 Les skis, contre le mur, se sont mis à bouger. Un seul d'abord, qui glisse de quelques centimètres, grince sur le ciment. Puis deux. Puis toute la rangée, doucement, comme une forêt de lances secouées par un vent qui ne vient de nulle part.
 

@@ -17,7 +17,7 @@ Et le garçon, debout à côté du banc, qui le regarde.
 
 — Wyatt, dit Bastien.
 
-Il est translucide. On voit à travers lui l'ampoule, le mur, le fil du plafond. Mais il est là. Il a les mains ouvertes, un peu écartées, comme quand on veut prouver qu'on n'a rien dans les poches. La chemise est blanche. La lèvre n'est plus fendue. Il y a, dans sa voix, un écho très léger, comme au fond d'une cave.
+Il est translucide. On voit à travers lui l'ampoule, le mur, le fil du plafond. Mais il est là. Il a les mains ouvertes, un peu écartées, comme quand on veut prouver qu'on n'a rien dans les poches. La chemise est blanche. La lèvre n'est plus fendue. Il y a, dans sa voix, un écho léger, comme au fond d'une cave.
 
 — Je suis mort, dit-il.
 
@@ -25,7 +25,7 @@ Il est translucide. On voit à travers lui l'ampoule, le mur, le fil du plafond.
 
 — Si. Regarde.
 
-Wyatt regarde. Contre le banc, le corps de Bastien est resté assis, la tête sur l'épaule, immobile, vide. Il n'ose pas le regarder longtemps. Il baisse les yeux. Quelque chose en lui, quelque chose de très profond, se met à hurler sans bruit.
+Wyatt regarde. Contre le banc, le corps de Bastien est resté assis, la tête sur l'épaule, immobile, vide. Il n'ose pas le regarder longtemps. Il baisse les yeux. Quelque chose en lui, quelque chose de profond, se met à hurler sans bruit.
 
 — Pas maintenant, dit Bastien, avec une douceur infinie. Tu hurleras tout à l'heure. Là, j'ai très peu de temps, et je dois te demander une chose.
 
@@ -45,7 +45,7 @@ Il s'approche. Il ne marche pas : il glisse, sans toucher le sol. Il s'arrête d
 
 — Là.
 
-Il tourne la tête. Au fond de la pièce, dans l'angle où les skis sont rangés, il y a quelque chose qui n'existait pas une seconde plus tôt. Un rectangle de lumière, tout simple, tout doux, de la couleur d'une fin d'après-midi en juillet. Il n'a pas de poignée. Il n'a pas besoin. On sent derrière lui une chaleur immense, un calme absolu, une tendresse qui n'a pas de visage. Il y a de la musique, peut-être, très loin, très calme, qui ressemble à un slow qui ne finirait jamais.
+Il tourne la tête. Au fond de la pièce, dans l'angle où les skis sont rangés, il y a quelque chose qui n'existait pas une seconde plus tôt. Un rectangle de lumière, tout simple, tout doux, de la couleur d'une fin d'après-midi en juillet. Il n'a pas de poignée. Il n'a pas besoin. On sent derrière lui une chaleur immense, un calme absolu, une tendresse qui n'a pas de visage. Il y a de la musique, peut-être, loin, calme, qui ressemble à un slow qui ne finirait jamais.
 
 — Je peux y aller, dit Bastien. Tout de suite. On m'a dit que c'est très bien. Que je n'aurai plus mal. Que je n'aurai plus jamais peur de moi.
 
@@ -55,7 +55,7 @@ Il ne croit pas à ce qu'il dit. Il l'a dit parce que c'est la seule chose qu'on
 
 Bastien sourit.
 
-— Tu mens très mal.
+— Tu mens mal.
 
 — Va-t'en, murmure Wyatt, en pleurant. Va. Je veux que tu aies pas mal.
 
@@ -118,6 +118,14 @@ Il y a un silence. La poussière flotte. Dans la lumière jaune de l'ampoule imm
 Il ne finit pas sa phrase. Il baisse les yeux.
 
 — Le reste reste avec moi.
+
+— Alors dis-moi ce que je pourrai faire.
+
+— Déplacer ce que tu vois. Rendre léger ce qui est lourd. Arrêter ce qui va tomber. La partie qui protège. Pas lire dans les têtes. Pas rendre la vie. Jamais. J'ai essayé, une fois, avec un chat : il a ouvert un œil, c'est tout. Il n'a jamais bougé.
+
+— Et le prix ?
+
+— Il suit la taille. Une chose petite, ça prend un souvenir. Un nom, un goût. Une chose grosse, un jour. Une chose énorme, une année. Je ne sais pas pourquoi. Et quand c'est la colère qui décide à ta place, le compteur s'en moque : il prend ce qu'il veut.
 
 — Qu'est-ce que c'est, le reste ?
 
@@ -187,7 +195,7 @@ Il pense à Messier treize. Il pense à un coin de monde serré pour ne pas avoi
 
 Il n'y a rien à ajouter.
 
-Wyatt fait le seul geste qui lui reste. Il tend la main. Il ne touche pas Bastien : il touche le froid qui l'entoure, et dans ce froid, quelque chose se serre contre ses doigts comme une main très petite, très légère, qui aurait attendu depuis toujours qu'on la prenne.
+Wyatt fait le seul geste qui lui reste. Il tend la main. Il ne touche pas Bastien : il touche le froid qui l'entoure, et dans ce froid, quelque chose se serre contre ses doigts comme une main petite, très légère, qui aurait attendu depuis toujours qu'on la prenne.
 
 — D'accord, dit-il.
 
@@ -197,7 +205,7 @@ Wyatt fait le seul geste qui lui reste. Il tend la main. Il ne touche pas Bastie
 
 Bastien ferme les yeux.
 
-Il y a un instant très long, très pur, où la lumière de la porte vacille et semble hésiter, comme une flamme devant une fenêtre ouverte. Puis, doucement, sans bruit, elle s'éteint.
+Il y a un instant long, pur, où la lumière de la porte vacille et semble hésiter, comme une flamme devant une fenêtre ouverte. Puis, doucement, sans bruit, elle s'éteint.
 
 Le rectangle disparaît. Le mur est un mur de planches ordinaires.
 
@@ -217,6 +225,6 @@ Il se penche. Il pose son front contre celui de Wyatt, à travers le froid, à t
 
 Wyatt ferme les yeux.
 
-Il sent une chaleur énorme lui monter dans la poitrine, qui n'est ni une brûlure ni une caresse, qui est la sensation de quelqu'un qui entre dans la maison par la porte de derrière, et qui s'installe, et qui pose ses affaires. Il sent le monde changer de poids. Il sent chaque objet de la pièce devenir léger comme une feuille. Il sent la peur quitter ses doigts. Il sent, très loin, très profond, un vaste grondement qui n'est pas le sien, qui ne lui appartient pas, qui frappe en cadence contre une porte intérieure, et qui commence à s'ouvrir.
+Il sent une chaleur énorme lui monter dans la poitrine, qui n'est ni une brûlure ni une caresse, qui est la sensation de quelqu'un qui entre dans la maison par la porte de derrière, et qui s'installe, et qui pose ses affaires. Il sent le monde changer de poids. Il sent chaque objet de la pièce devenir léger comme une feuille. Il sent la peur quitter ses doigts. Il sent, loin, profond, un vaste grondement qui n'est pas le sien, qui ne lui appartient pas, qui frappe en cadence contre une porte intérieure, et qui commence à s'ouvrir.
 
 Et le temps repart.

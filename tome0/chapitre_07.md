@@ -75,17 +75,17 @@ Bastien rit, tout bas, et cette vibration passe d'un corps à l'autre, comme une
 
 — Même si t'es plus là, dit Wyatt, la gorge serrée. Je me souviendrai de ça.
 
-Bastien relève la tête. Ses yeux sont tout près. Ils sont d'un brun très sombre, avec des éclats d'or autour de la pupille, que Wyatt n'avait jamais remarqués, et qui doivent y être depuis toujours. Il y a des larmes dedans. Elles ne coulent pas. Elles brillent seulement, à la lueur des bougies, comme deux petites étoiles qu'il aurait gardées pour lui.
+Bastien relève la tête. Ses yeux sont tout près. Ils sont d'un brun sombre, avec des éclats d'or autour de la pupille, que Wyatt n'avait jamais remarqués, et qui doivent y être depuis toujours. Il y a des larmes dedans. Elles ne coulent pas. Elles brillent seulement, à la lueur des bougies, comme deux petites étoiles qu'il aurait gardées pour lui.
 
 — Je t'aime, dit Bastien.
 
 Il le dit sans bruit, du bout des lèvres, comme on glisse un papier sous une porte.
 
-Wyatt ne répond pas. Il ne peut pas. Il hoche seulement la tête, deux fois, très lentement.
+Wyatt ne répond pas. Il ne peut pas. Il hoche seulement la tête, deux fois, lentement.
 
 Et dans la lumière de la braise, au milieu de la salle des fêtes d'un chalet de colonie de vacances, sous un carton qui annonce *Boum du Mélèze 13*, deux garçons de quatorze et quinze ans se penchent l'un vers l'autre et s'embrassent.
 
-Un baiser très court, très maladroit, très pur. Les lèvres froides, un peu sèches, qui se trouvent à la deuxième tentative. Un baiser sans suite et sans promesse, tel qu'on en donne dans les histoires, et qu'on a envie de garder toute sa vie pour s'en servir quand tout le reste aura disparu.
+Un baiser très court, maladroit, pur. Les lèvres froides, un peu sèches, qui se trouvent à la deuxième tentative. Un baiser sans suite et sans promesse, tel qu'on en donne dans les histoires, et qu'on a envie de garder toute sa vie pour s'en servir quand tout le reste aura disparu.
 
 Ça dure trois secondes.
 
@@ -101,15 +101,15 @@ La lumière revient.
 
 Elle revient d'un seul coup, blanche, crue, impitoyable, éclairant tout : les guirlandes décolorées, les bougies maladroites, le papier crépon fripé, le disque qui tourne dans le vide, et au centre de la salle, deux garçons enlacés, encore penchés l'un vers l'autre, les yeux grands ouverts.
 
-Il y a quarante visages.
+Quarante visages.
 
-Il y a des bouches ouvertes, des mains devant des yeux, des gloussements étouffés. Il y a Sandrine qui a lâché Fabrice, Valérie qui détourne la tête, Nathalie debout, très pâle, qui avance d'un pas comme pour s'interposer, et que Stéphane retient par la manche sans comprendre pourquoi.
+Des bouches ouvertes, des mains devant des yeux, des gloussements étouffés. Sandrine a lâché Fabrice, Valérie qui détourne la tête, Nathalie debout, très pâle, qui avance d'un pas comme pour s'interposer, et que Stéphane retient par la manche sans comprendre pourquoi.
 
-Il y a Christiane qui crie quelque chose. Il y a Jean-Luc qui regarde le plafond.
+Christiane crie quelque chose. Jean-Luc regarde le plafond.
 
-Il y a Gilles, debout près de l'interrupteur, les lèvres serrées, qui dit à voix basse « je suis désolé ».
+Gilles, debout près de l'interrupteur, les lèvres serrées, dit à voix basse « je suis désolé ».
 
-Et il y a Patrick. Patrick qui, du centre de la pièce, avec la bienveillance d'un animateur de télévision, applaudit très lentement.
+Et il y a Patrick. Patrick qui, du centre de la pièce, avec la bienveillance d'un animateur de télévision, applaudit lentement.
 
 — Eh bien, dit-il, voilà qui est clair.
 
@@ -123,7 +123,7 @@ Personne ne bouge.
 
 — Je ne crois pas, dit Patrick, doucement.
 
-Il y a dans sa voix un ton qui fait baisser les yeux à tout le monde, un ton poli, presque affectueux, comme celui d'un professeur qui vient de trouver une faute dans un devoir.
+Nathalie, elle, a disparu. Wyatt ne le remarque pas. Elle a glissé le long du mur, a poussé la porte du fond, et s'est mise à courir dans le couloir en direction du bureau de Gilles et de son téléphone à cadran. Dans la voix de Patrick, entre-temps, il y a un ton qui fait baisser les yeux à tout le monde, un ton poli, presque affectueux, comme celui d'un professeur qui vient de trouver une faute dans un devoir.
 
 — Il y a des choses qu'on ne laisse pas passer. Des choses qu'on doit régler avant le retour. Pour les parents. Pour le groupe.
 
@@ -165,7 +165,7 @@ Les ampoules colorées du plafond, une à une, s'éteignent. Sans qu'on les touc
 
 Wyatt voit Bastien serrer la mâchoire. Il voit sa respiration se faire hachée. Il comprend qu'il se retient, qu'il se retient de toutes ses forces, de tout ce qu'il a, parce qu'il sait ce qui arriverait s'il cessait de se retenir.
 
-Alors Bastien dit à voix très basse, pour lui seul, une phrase que personne d'autre n'entend :
+Alors Bastien dit à voix basse, pour lui seul, une phrase que personne d'autre n'entend :
 
 — Je veux pas leur faire de mal.
 
