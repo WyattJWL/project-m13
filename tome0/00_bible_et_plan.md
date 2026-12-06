@@ -23,4 +23,19 @@
 1. Le car · 2. Le Mélèze n°13 · 3. La neige obéit · 4. Messier 13 · 5. Les rumeurs · 6. La boum du vendredi 13 · 7. Le slow · 8. La salle du fond · 9. Le choix · 10. Le mur · 11. La version officielle · 12. Projection astrale
 
 ## Fait
-- Chapitre 1 : écrit (v1).
+- **12 chapitres écrits (v1)**, environ 18 000 mots, PDF : `PROJECT-M13_Tome0_complet.pdf` (`python3 tome0/build_pdf.py`).
+
+## Décisions prises pendant l'écriture [À VALIDER]
+- Attaque : **Patrick** (moniteur, 24 ans) orchestre, avec **Laurent** (16), **Fabrice** et **Thierry**. Le tirage au sort de la boum est truqué.
+- Mort de Bastien : poussé, la tête heurte le banc de chêne. Il ne s'est pas défendu : « Si je commence, je m'arrête plus. »
+- **Le choix** (ch. 9) : porte de lumière / rester en gardien. Prix : « Pour donner, il faut abandonner une année » (origine de la règle de la machine). Bastien garde la rage, Wyatt reçoit « ce qu'il peut porter ».
+- **Le carnage** (ch. 10) : Laurent, Fabrice et Patrick meurent ; **Thierry est épargné** (se pendra en 1984) ; **Nathalie** voit tout et garde le secret. Origine des **lignes verticales bleues** : la cage de rage de Bastien.
+- Version officielle : « avalanche sur l'annexe », 4 morts (Patrick Moreau, Laurent Dufresne, Fabrice Lemaire, Bastien Roche). Gilles ment et se tait.
+- Wyatt perd **l'été de ses 16 ans** (« quelqu'un la garde » : la source / Kayden ? à définir).
+- Épilogue : **vendredi 13 décembre 1991** (vérifié : vendredi 13). Lettre du Dr K. Vasseur, « Programme M.13, treizième essai » → les deux fondateurs.
+- Noms de famille inventés : Moreau, Dufresne, Lemaire, Roche, Garnier.
+
+## À vérifier avant publication
+- Dates exactes des vacances de février 1981 (zone B).
+- Cohérence avec Kayden Vasseur (16 ans en 1991) et Franck (7 ans en 1991).
+

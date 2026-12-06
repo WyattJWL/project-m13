@@ -11,7 +11,7 @@ Il est assis côté vitre, rangée neuf, avec son sac de sport sur les genoux pa
 
 Sa mère est là, quelque part. Elle a dit qu'elle ne resterait pas jusqu'au départ, qu'elle avait le petit déjeuner à préparer, et elle est restée. Il le sait parce qu'il a vu le manteau vert, tout au bout, près de la grille. Il ne lève pas la main. Il est trop vieux pour ça. Il lève juste le menton, très légèrement, et le manteau vert lève le sien.
 
-Il a quatorze ans, dont trois mois de trop dans les yeux de sa mère et six de trop dans ceux des autres.
+Il a quatorze ans, dont trois mois de trop dans les yeux de sa mère et une année entière de trop dans ceux des autres.
 
 — Tu comptes garder cette place toute la nuit ?
 
